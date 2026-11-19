@@ -15,3 +15,7 @@ npm run build   # astro build + check
 ```
 
 No client data, no secrets in this repo. Form secrets (`SHEET_WEBHOOK`, `RESEND_API_KEY`) live in Cloudflare Pages settings.
+
+## After every production deploy
+
+`node scripts/indexnow.mjs` - tells Bing (IndexNow) to recrawl every sitemap URL. Key file: `public/ac630bca2ca7e39c58056f9ef8666719.txt` (do not delete).
