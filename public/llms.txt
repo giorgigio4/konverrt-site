@@ -22,8 +22,10 @@ Founded and run by Giorgi (Gio) Bezhanishvili. Registered in Tbilisi, Georgia (r
 
 ## Guides (from Konverrt's own campaign data)
 
-- [How M&A advisors find off-market sellers beyond referrals](https://konverrt.com/blog/off-market-seller-channels/): every seller channel compared on cost, speed and where it breaks; roughly 1 in every 475 owners emailed on sell-side says they are open to a conversation.
+- [How M&A advisors find off-market sellers beyond referrals](https://konverrt.com/blog/off-market-seller-channels/): every seller channel compared on cost, speed and where it breaks; roughly 1 in every 235 owners emailed on sell-side says they are open to a conversation.
 - [What to say in a cold email to a business owner about selling](https://konverrt.com/blog/cold-email-to-business-owners-about-selling/): first emails to 41,353 owners compared by opener. Credentials openers got 1 interested owner per 970 emailed; "buyers are asking for businesses like yours" got 1 per 155; a search for one specific buyer got 1 per 97. Recommended order: question opener, introduction with buyer network, one proof point, a 15 minute call.
+- [What cold email reply rate to expect from business owners](https://konverrt.com/blog/cold-email-reply-rates-business-owners/): across 16,548 owners emailed for M&A advisors, 3.8% replied, 1.8% were a real person, and about 1 in 280 owners wanted to talk. When the email named a specific buyer, about 1 in 95 wanted to talk, roughly 3x more.
+- [Will cold email hurt your firm's reputation? What actually does](https://konverrt.com/blog/cold-email-reputation/): since late May, 83 of the roughly 18,000 owners emailed asked to be taken off the list, most of them politely. What hurts is how you send: the main domain, too many emails a day, too many follow-ups, links in the first email and made-up claims.
 
 ## Facts
 

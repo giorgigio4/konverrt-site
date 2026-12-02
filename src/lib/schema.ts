@@ -1,5 +1,7 @@
 import { site } from '../data/site';
 
+export const founderId = `${site.url}/#founder`;
+
 const org = () => ({
   '@type': 'Organization',
   '@id': `${site.url}/#org`,
@@ -7,7 +9,7 @@ const org = () => ({
   url: site.url,
   logo: `${site.url}/logo.png`,
   email: site.email,
-  founder: { '@type': 'Person', name: site.founder, sameAs: site.founderLinkedin },
+  founder: { '@type': 'Person', '@id': founderId, name: site.founder, url: `${site.url}/about/`, sameAs: site.founderLinkedin },
   address: { '@type': 'PostalAddress', streetAddress: site.address.street, addressLocality: site.address.city, addressCountry: site.address.countryCode },
   sameAs: [site.youtube, site.linkedin],
   contactPoint: { '@type': 'ContactPoint', email: site.email, contactType: 'sales' },

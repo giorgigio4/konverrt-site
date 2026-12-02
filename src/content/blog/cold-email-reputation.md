@@ -2,6 +2,10 @@
 title: Will cold email hurt your firm's reputation? What actually does
 description: "Will cold email hurt your firm's reputation? Mostly no. What does hurt is how you send: your main domain, volume, follow-ups, links and made-up claims."
 kind: guide
+related:
+  - off-market-seller-channels
+  - cold-email-reply-rates-business-owners
+service: ma-advisors
 pubDate: 2026-11-12
 tldr: Mostly no. Owners do not remember a cold email the way you think they do, and very few react badly. Since late May, 83 of the roughly 18,000 owners we emailed asked to be taken off the list, most of them politely. What does hurt your reputation is how you send - from your main domain, too many emails a day, too many follow-ups, links in the first email and made-up claims.
 cover: /blog/cold-email-reputation/cover.webp

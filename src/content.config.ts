@@ -16,6 +16,8 @@ const blog = defineCollection({
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     sources: z.array(z.object({ label: z.string(), url: z.string().url().optional() })).default([]),
     draft: z.boolean().default(false),
+    related: z.array(z.string()).default([]),       // slugs of sibling/hub posts, rendered as "Keep reading"
+    service: z.enum(['ma-advisors', 'pe-firms']).optional(), // the one service page this post links to
   }),
 });
 export const collections = { blog };

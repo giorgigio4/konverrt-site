@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Mark from '../components/Mark.astro';
 import Section from '../components/Section.astro';
@@ -14,6 +15,7 @@ const videos = [
   { id: 'TVNjdZtkBRQ', title: 'Do This To 10x Your Cold Email Campaign Results' },
   { id: 'tdkEvZu7qmY', title: "I Scraped THOUSANDS of Leads on Crunchbase for FREE (Here's How)" },
 ];
+const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const refuse = [
   'Count a "remove me", a broker or an out-of-office as a lead',
   'Send the same owner to two clients',
@@ -52,6 +54,13 @@ const refuse = [
     </ul>
 
     <p class="mt-10 mono note">{site.name} · Registration number {site.regNumber} · {site.address.street}, {site.address.city}, {site.address.country} · <a href={`mailto:${site.email}`}>{site.email}</a></p>
+  </Section>
+  <Section title="What I've written" tight>
+    <ul class="grid gap-6 md:grid-cols-2 max-w-4xl">
+      {posts.map((p) => (
+        <li><a href={`/blog/${p.id}/`} class="link font-medium">{p.data.title}</a><p class="mt-1 text-sm text-ink-2">{p.data.description}</p></li>
+      ))}
+    </ul>
   </Section>
   <Section title="I also record on YouTube" tight band>
     <p class="text-ink-2 max-w-prose">How we set up cold email, keep it out of spam and pick the right partner. You can also find me on <a class="link" href={site.founderLinkedin} target="_blank" rel="me noopener">LinkedIn</a>.</p>
