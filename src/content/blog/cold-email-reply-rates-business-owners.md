@@ -1,6 +1,6 @@
 ---
 title: What cold email reply rate to expect from business owners
-description: "What cold email reply rate should you expect from business owners? About 1.8% real replies for an advisor, and 2.8% when you name a buyer."
+description: "What cold email reply rate should you expect from business owners? About 1.8% real replies for an M&A advisor, and 2.8% when you name a specific buyer."
 kind: guide
 related:
   - off-market-seller-channels

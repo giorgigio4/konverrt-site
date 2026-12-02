@@ -1,6 +1,6 @@
 ---
 title: How M&A advisors find off-market sellers beyond referrals
-description: Every way an M&A advisor can find off-market sellers beyond referrals, compared side by side on cost, speed and where each one breaks.
+description: "Every way an M&A advisor can find off-market sellers beyond referrals, compared side by side on cost, speed and where each one breaks, with our own numbers."
 kind: guide
 related:
   - cold-email-to-business-owners-about-selling
@@ -8,7 +8,7 @@ related:
   - cold-email-reputation
 service: ma-advisors
 pubDate: 2026-11-06
-tldr: Referrals work, but you cannot time them or predict them. To find off-market sellers on purpose, you need at least one channel that reaches owners directly and on your timeline. For most small advisory firms that means a researched list plus short, plain outreach by email, LinkedIn and phone. Content and events build your name, but they bring owners tomorrow, and you need a pipeline today.
+tldr: "Referrals work, but you cannot time them. To find off-market sellers on purpose, you need a channel that reaches owners directly and on your timeline. For most small advisory firms that means a researched list plus short, plain outreach by email, LinkedIn and phone. Roughly 1 in every 235 owners we email says they are open to a conversation."
 cover: /blog/off-market-seller-channels/cover.webp
 coverAlt: Ink illustration of envelopes curving across a dark desk around a brass postmark stamp, one envelope in blue
 faq:
