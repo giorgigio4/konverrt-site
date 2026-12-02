@@ -1,0 +1,20 @@
+---
+// Slow, endless row of owner-reply cards (results page). The list is rendered twice so the loop is
+// seamless; the copy is aria-hidden + inert so screen readers and keyboards see each reply once.
+// Pauses on hover/focus/touch. With reduced motion it becomes a plain swipeable row.
+import ReplyQuote from './ReplyQuote.astro';
+interface Item { quote: string; who: string; img?: string }
+interface Props { items: Item[]; label: string; direction?: 'left' | 'right'; secondsPerCard?: number }
+const { items, label, direction = 'left', secondsPerCard = 12 } = Astro.props;
+const duration = `${items.length * secondsPerCard}s`;
+---
+<div class="marquee" data-dir={direction} style={`--marquee-duration: ${duration}`} role="region" aria-label={label} tabindex="0">
+  <div class="marquee-track">
+    <ul class="marquee-group">
+      {items.map((r) => <li class="marquee-item"><ReplyQuote quote={r.quote} who={r.who} img={r.img} /></li>)}
+    </ul>
+    <ul class="marquee-group" aria-hidden="true" inert>
+      {items.map((r) => <li class="marquee-item"><ReplyQuote quote={r.quote} who={r.who} img={r.img} /></li>)}
+    </ul>
+  </div>
+</div>

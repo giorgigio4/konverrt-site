@@ -156,6 +156,23 @@ input, textarea, select { font: inherit; }
 @media (max-width: 767px) { .desk, .desk-3 { columns: 1; } }
 @media (prefers-reduced-motion: reduce) { .desk > * { transform: none; transition: none; } }
 
+/* Reply carousel (results page): one slow row instead of a long wall. Gio 2026-12-02. */
+.marquee { overflow: hidden; padding-block: 8px 16px; -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent); }
+.marquee:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+.marquee-track { display: flex; width: max-content; animation: marquee var(--marquee-duration, 80s) linear infinite; }
+.marquee[data-dir="right"] .marquee-track { animation-direction: reverse; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track, .marquee:active .marquee-track { animation-play-state: paused; }
+.marquee-group { display: flex; gap: 24px; padding: 0 24px 0 0; margin: 0; list-style: none; }
+.marquee-item { flex: none; width: min(380px, 82vw); }
+.marquee-item > figure { box-shadow: var(--shadow-letter); }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-mask-image: none; mask-image: none; }
+  .marquee-track { animation: none; }
+  .marquee-group[aria-hidden="true"] { display: none; }
+  .marquee-item { scroll-snap-align: start; }
+}
+
 /* Chapter band behind alternating sections */
 .band { background: var(--color-paper-2); border-block: 1px solid var(--color-line); }
 

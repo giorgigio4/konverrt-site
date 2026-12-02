@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Section from '../components/Section.astro';
-import ReplyQuote from '../components/ReplyQuote.astro';
+import ReplyCarousel from '../components/ReplyCarousel.astro';
 import ReplyGlyph from '../components/ReplyGlyph.astro';
 import Cta from '../components/Cta.astro';
 import Mark from '../components/Mark.astro';
@@ -26,9 +26,7 @@ const buy = replies.filter((r) => r.side === 'buy');
       <blockquote class="quote-lg flex gap-4"><span class="mt-2 md:mt-3 shrink-0"><ReplyGlyph /></span><span>{sell[0].quote}</span></blockquote>
       <figcaption class="mt-4 ml-9 text-sm text-muted">{sell[0].who} · <ViewLink img={sell[0].img} alt={`Redacted reply: ${sell[0].who}`} class="link" /></figcaption>
     </figure>
-    <div class="desk">
-      {sell.slice(1).map((r) => <ReplyQuote quote={r.quote} who={r.who} img={r.img} />)}
-    </div>
+    <ReplyCarousel items={sell.slice(1)} label="More sell-side owner replies" direction="left" />
   </Section>
 
   <Section title="Buy-side search" intro="Owner-run companies that fit a buyer's thesis. Industry and size shown; location withheld to protect the search." id="buy-side">
@@ -36,9 +34,7 @@ const buy = replies.filter((r) => r.side === 'buy');
       <blockquote class="quote-lg flex gap-4"><span class="mt-2 md:mt-3 shrink-0"><ReplyGlyph /></span><span>{buy[3].quote}</span></blockquote>
       <figcaption class="mt-4 ml-9 text-sm text-muted">{buy[3].who} · <ViewLink img={buy[3].img} alt={`Redacted reply: ${buy[3].who}`} class="link" /></figcaption>
     </figure>
-    <div class="desk">
-      {buy.filter((_, i) => i !== 3).map((r) => <ReplyQuote quote={r.quote} who={r.who} img={r.img} />)}
-    </div>
+    <ReplyCarousel items={buy.filter((_, i) => i !== 3)} label="More buy-side owner replies" direction="right" />
   </Section>
 
   <Section title="Two case studies" id="case-studies">
