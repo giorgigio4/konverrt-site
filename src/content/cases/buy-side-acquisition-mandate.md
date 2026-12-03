@@ -17,9 +17,9 @@ stats:
   - { value: '17', label: 'accepted as qualified' }
 cover: /case/buy-side/bison-dashboard.webp
 coverHeight: 934
-coverAlt: The EmailBison campaign dashboard for this search, 9 June to 24 August 2026 - 2,550 emails sent, 916 people contacted, 102 replies (11.14%), 40 bounced, 20 tagged interested - with a chart of daily sends.
-coverCaption: The live EmailBison dashboard for this search. Bison counts bounces against people contacted (40 of 916); against emails sent it is 1.57%. "Interested" is Bison's own tag - after research we introduced 19.
-calendly: In 30 minutes I'll understand your mandate, your criteria, and whether outbound is the right instrument for it. If it isn't, I'll say so.
+coverAlt: Our email sending software's dashboard for this search, 9 June to 24 August 2026 - 2,550 emails sent, 916 people contacted, 102 replies (11.14%), 40 bounced, 20 tagged interested - with a chart of daily sends.
+coverCaption: A screenshot from the email sending software we used for this search. "Bounced" means emails that didn't arrive - 40 of them, which is 4.37% counted against the 916 owners, or 1.57% of all emails sent. "Interested" is the software's own label; after checking each one, we introduced 19.
+calendly: In 30 minutes I'll understand your mandate, your criteria, and whether reaching out to owners by email is the right fit for it. If it isn't, I'll say so.
 card:
   title: 19 owners introduced to a first-time acquirer, in under 8 weeks
   blurb: A buy-side M&A firm searching for founder-owned logistics operators on behalf of a PE-backed platform with no completed deals to point to.
@@ -53,7 +53,7 @@ The platform was a first-time acquirer. No completed deals, no name recognition.
 
 So we flipped it. Owners in a consolidating industry aren't afraid of selling - they are afraid of disappearing. Staff cut, their name off the building, operator number 41 in someone else's network. To that owner, a long list of past deals isn't reassurance, it's the risk.
 
-Being one of a buyer's first conversations is the opposite of being absorbed. That became the angle in every campaign, and it is the main reason this search produced at the rate it did.
+Being one of a buyer's first conversations is the opposite of being absorbed. That became the core message in every email, and it is the main reason this search produced at the rate it did.
 
 ## Building a List of Owners Nobody Else Has
 
@@ -68,42 +68,42 @@ Every contact was checked before a single email went out:
 3. is the company still independent
 4. what does it really do, because the label a company gives itself is often wrong
 
-One more check exists because of a mistake we caught ourselves. Enrichment tools sometimes attach a real person at a completely different company to a small firm's record - we found inboxes at a big tech company, a news organization and a government agency. So now the email domain has to match the company, or the contact is dropped.
+One more check exists because of a mistake we caught ourselves. The tools that look up email addresses sometimes return a real person at a completely different company - we found inboxes at a big tech company, a news organization and a government agency. So now the email address has to belong to the company's own website, or the contact is dropped.
 
 **917 owners passed. 916 were emailed.**
 
 ## What We Wrote, and What Worked
 
-Three angles ran side by side, each a short sequence with a first email under 120 words. Before writing anything, we mapped the competing buyers and banned the phrases they all use about themselves, along with the words that read like a private equity form letter: *synergies, platform, value creation, portfolio company, roll-up*. The emails talked about routes, drivers and contracts instead.
+We wrote three different approaches and ran them side by side, each a short series of emails with the first one under 120 words. Before writing anything, we mapped the competing buyers and banned the phrases they all use about themselves, along with the words that read like a private equity form letter: *synergies, platform, value creation, portfolio company, roll-up*. The emails talked about routes, drivers and contracts instead.
 
 What worked:
 
 - **Plain subject lines.** The best one was the owner's first name, in lowercase.
 - **The second email beat the first.** It named the consolidation wave and made one point: this buyer wants owners who stay and keep running their business, not former owners who end up as employees.
-- **Room to say "not yet".** Every sequence made it fine to be years away, so owners who weren't selling still wrote back.
-- **The breakup email.** Roughly a quarter of all human replies came from the last email - a short note that takes the owner off the list and leaves the door open. One owner answered it by asking for a meeting.
+- **Room to say "not yet".** Every email series made it fine to be years away, so owners who weren't selling still wrote back.
+- **The last email.** Roughly a quarter of all replies from real people came from the final email - a short note that takes the owner off the list and leaves the door open. One owner answered it by asking for a meeting.
 
-<figure><img src="/case/buy-side/breakup-email.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A three-email sequence - email 1, email 2, and a highlighted breakup email - with an arrow from the breakup email to a reply bubble, labelled roughly 25 percent of all human replies." /></figure>
+<figure><img src="/case/buy-side/breakup-email.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A three-email series - email 1, email 2, and a highlighted final email - with an arrow from the final email to a reply bubble, labelled roughly 25 percent of all replies from real people." /></figure>
 
 ## Sending That Stays Out of Spam
 
-<figure><img src="/case/buy-side/infrastructure.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Four-step flow: dedicated domains with SPF, DKIM and DMARC; a grid of mailboxes each capped at 15 emails a day; a two to three week warm-up; then the inbox. Below: 1.57% bounce, 1 unsubscribe, plain text with no tracking." /></figure>
+<figure><img src="/case/buy-side/infrastructure.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Four-step flow: separate email addresses set up and verified, a grid of email accounts each sending about 15 emails a day, two to three weeks of light use, then the inbox. Below: 1.57% of emails did not arrive, plain emails with no tracking." /></figure>
 
-The client's own domain never sends. We use separate lookalike domains with SPF, DKIM and DMARC set up, spread the volume across dozens of mailboxes at about 15 emails a day each, warm them up for 2-3 weeks, and send plain text with no tracking and no links.
+The client's own email address never sends. We set up separate email accounts on new web addresses that lead to the client's website, send only about 15 emails a day from each, and use them lightly for 2-3 weeks before the real emails start. Every email is plain, like one a person types: no pictures, no links, nothing that tracks whether it was opened.
 
-We also scan our own domains against blacklists. Mid-search that scan caught a batch going bad, and we moved to fresh ones before it showed in the results. **Across 2,550 emails: a 1.57% bounce rate and one unsubscribe.**
+We also check those addresses regularly against the lists spam filters use. Mid-search one batch started slipping, and we replaced it before the results felt it. **Of 2,550 emails, only 1.57% didn't arrive.**
 
 ## Every Reply Is Researched Before the Client Sees It
 
 <figure><img src="/case/buy-side/lead-notification.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Three redacted lead cards fanned out: one marked needs client input, one marked qualified and researched with a strong fit, and one marked declined as out of scope." /></figure>
 
-We don't forward every positive reply. Each one is researched - revenue, headcount, ownership, geography, what the company really does, and whether the person replying makes the decision - then scored against a written rubric of the buyer's criteria.
+We don't forward every positive reply. Each one is researched - revenue, headcount, ownership, geography, what the company really does, and whether the person replying makes the decision - then checked against a written checklist of the buyer's criteria.
 
 - **Fits:** the client gets our research, the fit call and the full email thread.
 - **Doesn't fit:** we decline politely on the client's behalf.
 - **Borderline:** we flag it with the exact open question.
 
-**We researched 35 replies and introduced 19.** The originators only spent time on owners who had already passed the buyer's criteria. The rubric is kept per mandate, so when this client later ran a second search with different criteria, the same company could pass one and fail the other.
+**We researched 35 replies and introduced 19.** The originators only spent time on owners who had already passed the buyer's criteria. The checklist is kept per mandate, so when this client later ran a second search with different criteria, the same company could pass one and fail the other.
 
 ## What Went Wrong
 
@@ -117,10 +117,10 @@ We also switched off angles that produced no qualified owners instead of letting
 
 ## What Owners Told Us
 
-Of 73 human replies, with auto-replies and out-of-office messages removed, just under half were interested.
+Of 73 replies from real people, with auto-replies and out-of-office messages removed, just under half were interested.
 
 <figure class="card p-6 md:p-8" aria-label="How 73 owners replied, by category">
-  <div class="flex flex-wrap items-baseline justify-between gap-2"><h3 class="case-h3 !mt-0">How owners replied</h3><span class="mono">73 human replies, by category</span></div>
+  <div class="flex flex-wrap items-baseline justify-between gap-2"><h3 class="case-h3 !mt-0">How owners replied</h3><span class="mono">73 replies from real people</span></div>
   <ol class="mt-5 space-y-2.5">
     <li class="obj-row"><span class="text-ink-2">Interested</span><span class="obj-bar"><span style="width:100%"></span></span><span class="tabular-nums text-ink text-right">34</span></li>
     <li class="obj-row"><span class="text-ink-2">Not interested</span><span class="obj-bar"><span style="width:41%"></span></span><span class="tabular-nums text-ink text-right">14</span></li>
@@ -132,14 +132,14 @@ Of 73 human replies, with auto-replies and out-of-office messages removed, just 
     <li class="obj-row"><span class="text-ink-2">No longer at the company</span><span class="obj-bar"><span style="width:3%"></span></span><span class="tabular-nums text-ink text-right">1</span></li>
     <li class="obj-row"><span class="text-ink-2">Retired</span><span class="obj-bar"><span style="width:3%"></span></span><span class="tabular-nums text-ink text-right">1</span></li>
   </ol>
-  <figcaption class="mt-5 text-sm text-muted">Every human reply on the search, each one counted once. Auto-replies and out-of-office messages excluded.</figcaption>
+  <figcaption class="mt-5 text-sm text-muted">Every reply from a real person on this search, each one counted once. Auto-replies and out-of-office messages excluded.</figcaption>
 </figure>
 
 The objections were worth as much as the leads. One owner explained why earlier buyers couldn't close:
 
 > *"I had explored selling several months ago, but found that although we are profitable, we are not profitable enough for a buyer to add a large SBA loan payment into the mix and still be profitable. If someone doesnt have significant cash on hand, they are unlikely to be approved for a loan to acquire us."*
 
-The client's buyer had committed capital. It seemed too obvious to say, but an owner who had only met buyers hunting for an SBA loan didn't know that. So it went into the sequence and became one of its strongest lines.
+The client's buyer had committed capital. It seemed too obvious to say, but an owner who had only met buyers hunting for an SBA loan didn't know that. So we added it to the emails, and it became one of the strongest lines.
 
 The same owner added:
 
@@ -157,8 +157,7 @@ That isn't a no. It means stay in touch for the next two years. Other owners ask
 | Emails sent | 2,550 |
 | Unique prospects who replied | 102 |
 | **Reply rate** | **11.1%** |
-| Bounce rate | 1.57% |
-| Unsubscribes | 1 |
+| Emails that didn't arrive | 1.57% |
 | Replies researched and assessed | 35 |
 | Owners introduced to the buyer | 19 |
 | **Accepted as qualified** | **17** |

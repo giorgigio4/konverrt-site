@@ -17,9 +17,9 @@ stats:
   - { value: '0', label: 'introductions disputed' }
 cover: /case/wa-broker/bison-dashboard.webp
 coverHeight: 995
-coverAlt: The EmailBison dashboard for this search - 1,813 emails sent, 1,242 people contacted, 0 opens, 52 replies (4.19%), 41 bounced (3.3%), 0 unsubscribed, 20 tagged interested (38.46%) - with a chart of daily sends from early November.
-coverCaption: The live EmailBison dashboard for this search. Opens show 0 because we don't track opens. Bison counts bounces against people (41 of 1,242); per email sent it is 2.3%. "Interested" is 20 of the 52 replies.
-calendly: In 30 minutes I'll understand your market, the owners you want to meet, and whether outbound is the right channel for it. If it isn't, I'll say so.
+coverAlt: Our email sending software's dashboard for this search - 1,813 emails sent, 1,242 people contacted, 0 opens, 52 replies (4.19%), 41 bounced (3.3%), 0 unsubscribed, 20 tagged interested (38.46%) - with a chart of daily sends from early November.
+coverCaption: A screenshot from the email sending software we used for this search. It shows 0 opens because we don't track whether emails are opened. "Bounced" means emails that didn't arrive - 41 of them, which is 3.3% counted against the 1,242 owners, or 2.3% of all emails sent. "Interested" is 20 of the 52 owners who replied.
+calendly: In 30 minutes I'll understand your market, the owners you want to meet, and whether reaching out to owners by email is the right fit for you. If it isn't, I'll say so.
 card:
   title: 20 owners introduced to a local business broker, in 24 days
   blurb: A seller-side brokerage in Kitsap, Pierce and Thurston counties, Washington, looking for long-time owners of trade and service businesses.
@@ -33,7 +33,6 @@ card:
 
 ## The Broker and the Goal
 
-<figure><img src="/case/wa-broker/work-van.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A tradesman's work van parked outside a small single-storey workshop with fir trees and hills behind it." /></figure>
 
 The client is a small business brokerage on Washington's South Puget Sound. It works only on the seller's side, across Kitsap, Pierce and Thurston counties.
 
@@ -63,33 +62,31 @@ Her team also sent us the businesses they had already sold or were already talki
 
 We checked each company's own website address and phone area code. 169 were out of state and 8 couldn't be confirmed, so 177 came off before a single email. The 68 real Pierce County ones stayed.
 
-<figure><img src="/case/wa-broker/four-pins.webp" width="1600" height="900" loading="lazy" decoding="async" alt="An outline map of the United States with identical map pins scattered across several states; only the pin in Washington is highlighted, with a magnifying glass beside it." /></figure>
 
 That check now runs on every local list. **1,242 owners were emailed.**
 
 ## What We Wrote
 
-Every email came from the broker, under her own name, from mailboxes that point to her website.
+Every email came from the broker, under her own name, from email accounts that lead back to her website.
 
 The tone was owner to owner: she has owned businesses herself, she named the owner's trade and county, and she was clear she works only on the seller's side.
 
-The offer was a confidential look at what the business is worth, at no cost and with no commitment to sell. The follow-up made one point: you don't have to be ready to sell for a conversation to be useful.
+The offer was a confidential look at what the business is worth, at no cost and with no commitment to sell. The second email made one point: you don't have to be ready to sell for a conversation to be useful.
 
 No "potential", no buyer promises - her rules. The subject line was just the owner's first name.
 
 We also tested a second version of the first email. It pointed out that most owners only hear a number for their business when a buyer names one, and offered a two-minute value calculator plus a recent local sale.
 
-The two versions split the introductions almost evenly: 8 from the original, 6 from the calculator version, 3 from the follow-up and 3 we couldn't trace to a single email. At this size neither is a winner, so both keep running.
+The two versions split the introductions almost evenly: 8 from the original, 6 from the calculator version, 3 from the second email and 3 we couldn't trace to a single email. At this size neither is a winner, so both keep running.
 
-## Sending
+## How the Emails Went Out
 
-Eight new domains and 16 mailboxes in her name, warmed up before launch, each pointing to her real website so her main domain never sends.
+The emails went out from 16 separate email accounts in her name, set up just for this, so her main business email was never at risk. We used them lightly for a few weeks before the first real email went out.
 
-Plain text, no tracking and no links, which is why the dashboard shows 0 opens. Sending paused for Thanksgiving week. **Across 1,813 emails: a 2.3% bounce rate and no unsubscribes.**
+Each email was plain, like one a person types: no pictures, no links, nothing that tracks whether it was opened. Sending paused for Thanksgiving week. **Of 1,813 emails, only 2.3% didn't arrive.**
 
 ## What Came Back
 
-<figure><img src="/case/wa-broker/workbench-coffee.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Two coffee mugs facing each other on a workshop bench, with a folded sheet of paper and a pen between them and hand tools on the wall." /></figure>
 
 The first owner was introduced on launch day and the 20th on day 24. Every reply that showed interest was researched before it reached her - owner, trade, location, size - and all 20 fit the brief. None were disputed.
 
@@ -115,10 +112,10 @@ Some of what owners wrote back:
 
 <p class="quote-by">Owner, plumbing and heating company, WA</p>
 
-Of 42 human replies, with auto-replies removed:
+Of 42 replies from real people, with auto-replies removed:
 
 <figure class="card p-6 md:p-8" aria-label="How 42 owners replied, by category">
-  <div class="flex flex-wrap items-baseline justify-between gap-2"><h3 class="case-h3 !mt-0">How owners replied</h3><span class="mono">42 human replies, by category</span></div>
+  <div class="flex flex-wrap items-baseline justify-between gap-2"><h3 class="case-h3 !mt-0">How owners replied</h3><span class="mono">42 replies from real people</span></div>
   <ol class="mt-5 space-y-2.5">
     <li class="obj-row"><span class="text-ink-2">Interested</span><span class="obj-bar"><span style="width:100%"></span></span><span class="tabular-nums text-ink text-right">16</span></li>
     <li class="obj-row"><span class="text-ink-2">Not interested</span><span class="obj-bar"><span style="width:81%"></span></span><span class="tabular-nums text-ink text-right">13</span></li>
@@ -128,10 +125,10 @@ Of 42 human replies, with auto-replies removed:
     <li class="obj-row"><span class="text-ink-2">Raised a specific objection</span><span class="obj-bar"><span style="width:6%"></span></span><span class="tabular-nums text-ink text-right">1</span></li>
     <li class="obj-row"><span class="text-ink-2">No longer at the company</span><span class="obj-bar"><span style="width:6%"></span></span><span class="tabular-nums text-ink text-right">1</span></li>
   </ol>
-  <figcaption class="mt-5 text-sm text-muted">Every human reply on the search, each one counted once. Auto-replies and out-of-office messages excluded.</figcaption>
+  <figcaption class="mt-5 text-sm text-muted">Every reply from a real person on this search, each one counted once. Auto-replies and out-of-office messages excluded.</figcaption>
 </figure>
 
-Not every introduction is a listing this month, which is why there are more introductions (20) than replies tagged interested (16). Some owners are ready now, some are a few years out and want to know where they stand, and one asked to pick it up again in late spring 2027.
+Not every introduction is a listing this month, which is why there are more introductions (20) than replies marked interested (16). Some owners are ready now, some are a few years out and want to know where they stand, and one asked to pick it up again in late spring 2027.
 
 Each "not yet" is logged with the timing the owner gave, so the broker knows exactly when to come back.
 
@@ -145,8 +142,7 @@ Each "not yet" is logged with the timing the owner gave, so the broker knows exa
 | Emails sent | 1,813 |
 | Owners who replied | 52 |
 | **Reply rate** | **4.2%** |
-| Bounce rate (per email) | 2.3% |
-| Unsubscribes | 0 |
+| Emails that didn't arrive | 2.3% |
 | Replies researched | 20 |
 | **Owners introduced to the broker** | **20** |
 | Disputed | 0 |
