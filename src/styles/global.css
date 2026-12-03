@@ -351,3 +351,6 @@ html:not([data-mode="light"]) .mode-btn .i-sun { display: block; } html:not([dat
 .post table.stat td, .post table.stat thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--color-ink); }
 .post table.stat tbody tr:last-child > * { border-bottom: 0; }
 @media (max-width: 719px) { .post table.stat { font-size: 13.5px; line-height: 19px; } .post table.stat th, .post table.stat td { padding: 10px 6px; } .post table.stat th:first-child { padding-left: 10px; } .post table.stat thead th { white-space: normal; letter-spacing: 0.04em; font-size: 10.5px; } .post table.stat tbody th { width: auto; } }
+/* Owner-quote attribution under a markdown blockquote: tied to the quote, not a loose paragraph. */
+.case-body > .quote-by { margin-top: 6px; padding-left: 20px; font-size: 14px; line-height: 20px; color: var(--color-muted); }
+.case-body > .quote-by + blockquote { margin-top: 36px; }
