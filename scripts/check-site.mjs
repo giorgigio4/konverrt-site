@@ -46,5 +46,12 @@ for (const f of files.filter((p) => /dist\/blog\/[^/]+\/index\.html$/.test(p))) 
   if (!body.includes('"@type":"BlogPosting"')) { console.log(`${f}: missing BlogPosting schema`); bad++; }
   if (/\[NEEDS|\{\{|\bTODO\b/.test(body.replace(/<script[\s\S]*?<\/script>/g, ''))) { console.log(`${f}: unfilled placeholder`); bad++; }
 }
+// case-study pages: one h1, no unfilled placeholders, no Gamma leftovers
+for (const f of files.filter((p) => /dist\/results\/[^/]+\/index\.html$/.test(p))) {
+  const body = readFileSync(f, 'utf8');
+  const visible = body.replace(/<script[\s\S]*?<\/script>/g, '');
+  if ((body.match(/<h1[\s>]/g) || []).length !== 1) { console.log(`${f}: case study needs exactly one h1`); bad++; }
+  if (/\[NEEDS|\{\{|\bTODO\b|gamma\.app|Made with Gamma/.test(visible)) { console.log(`${f}: placeholder or Gamma leftover`); bad++; }
+}
 console.log(bad ? `FAILED: ${bad} hit(s) across ${files.length} files` : `ok: ${files.length} files clean`);
 process.exit(bad ? 1 : 0);

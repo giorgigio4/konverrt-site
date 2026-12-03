@@ -37,7 +37,7 @@ const strip = [4, 5, 1].map((n) => replies.find((r) => r.n === n)!);
   </Section>
   <Section title="What owners wrote back to sell-side outreach" tight>
     <div class="grid gap-4 md:grid-cols-3">{strip.map((r) => <ReplyQuote quote={r.quote} who={r.who} img={r.img} />)}</div>
-    <p class="mt-6"><a href="/results/" class="link text-sm">All replies and two sell-side case studies</a></p>
+    <p class="mt-6"><a href="/results/" class="link text-sm">All replies and case studies</a></p>
   </Section>
   <Cta />
 </Base>

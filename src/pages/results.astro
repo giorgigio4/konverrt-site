@@ -8,10 +8,12 @@ import Mark from '../components/Mark.astro';
 import ViewLink from '../components/ViewLink.astro';
 import { replies, testimonials } from '../data/replies';
 import { webPage, breadcrumb } from '../lib/schema';
-const title = 'Results - real owner replies and two case studies';
-const description = 'Redacted replies from business owners, campaign figures and two sell-side case studies.';
+import { getCollection } from 'astro:content';
+const title = 'Results - real owner replies and case studies';
+const description = 'Redacted replies from business owners, campaign figures and case studies from sell-side and buy-side searches.';
 const sell = replies.filter((r) => r.side === 'sell');
 const buy = replies.filter((r) => r.side === 'buy');
+const cases = (await getCollection('cases', ({ data }) => !data.draft)).sort((a, b) => a.data.order - b.data.order);
 ---
 <Base {title} {description} path="/results/" schema={[webPage(title, '/results/', description), breadcrumb([{ name: 'Home', path: '/' }, { name: 'Results', path: '/results/' }])]}>
   <Section>
@@ -37,38 +39,22 @@ const buy = replies.filter((r) => r.side === 'buy');
     <ReplyCarousel items={buy.filter((_, i) => i !== 3)} label="More buy-side owner replies" direction="right" />
   </Section>
 
-  <Section title="Two case studies" id="case-studies">
+  <Section title="Case studies" id="case-studies">
     <div class="grid gap-6 md:grid-cols-2">
-      <article class="card overflow-hidden flex flex-col" id="midwest-ma-advisor">
-        <a href="/results/midwest-ma-advisor/" class="block border-b border-line" aria-hidden="true" tabindex="-1"><img src="/case/midwest-thumb.webp" alt="" width="960" height="540" loading="lazy" decoding="async" class="w-full h-auto" /></a>
-        <div class="p-6 md:p-8 flex flex-col flex-1">
-        <p class="mono">Sell-side · Midwest</p>
-        <h3 class="mt-3 figure text-2xl">A $19M divestiture from cold email, for a 19-year M&A advisory firm</h3>
-        <p class="mt-4 text-ink-2">A CVA-certified advisory firm targeting $5M to $25M owner-run companies in manufacturing, construction and trades across two Midwest states. No referrals, no ad spend.</p>
-        <ul class="mt-5 space-y-2 text-ink-2">
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">8,500</span>companies researched, 16,000+ owners reached</li>
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">3.3%</span>reply rate from owners</li>
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">4+</span>in-person meetings with owner-operators of $3M to $20M companies</li>
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">$19M+</span>manufacturer, segment divestiture moving toward engagement inside 90 days</li>
-        </ul>
-        <p class="mt-auto pt-6"><a class="link" href="/results/midwest-ma-advisor/">Read the full case study</a></p>
-        </div>
-      </article>
-      <article class="card overflow-hidden flex flex-col" id="new-york-ma-advisory">
-        <a href="/results/new-york-ma-advisory/" class="block border-b border-line" aria-hidden="true" tabindex="-1"><img src="/case/new-york-thumb.webp" alt="" width="960" height="536" loading="lazy" decoding="async" class="w-full h-auto" /></a>
-        <div class="p-6 md:p-8 flex flex-col flex-1">
-        <p class="mono">Sell-side · New York</p>
-        <h3 class="mt-3 figure text-2xl">27 meetings, 5 LOIs, 3 closed, for a New York M&A advisory firm</h3>
-        <p class="mt-4 text-ink-2">A 47-person boutique advisory working $5M to $25M revenue companies, previously over 80% referral-sourced. What the client reported from the first engagement. The figures are the client's; we carry them as reported.</p>
-        <ul class="mt-5 space-y-2 text-ink-2">
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">36,000</span>companies sourced and qualified before a single email</li>
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">27</span>qualified seller meetings in 90 days</li>
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">80%</span>of meetings fit the deal criteria</li>
-          <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">5 / 3</span>LOIs signed / deals closed</li>
-        </ul>
-        <p class="mt-auto pt-6"><a class="link" href="/results/new-york-ma-advisory/">Read the full case study</a></p>
-        </div>
-      </article>
+      {cases.map((c) => (
+        <article class="card overflow-hidden flex flex-col" id={c.id}>
+          <a href={`/results/${c.id}/`} class="block border-b border-line" aria-hidden="true" tabindex="-1"><img src={c.data.card.thumb} alt="" width="960" height={c.data.card.thumbHeight} loading="lazy" decoding="async" class="w-full h-auto" /></a>
+          <div class="p-6 md:p-8 flex flex-col flex-1">
+          <p class="mono">{c.data.label}</p>
+          <h3 class="mt-3 figure text-2xl">{c.data.card.title}</h3>
+          <p class="mt-4 text-ink-2">{c.data.card.blurb}</p>
+          <ul class="mt-5 space-y-2 text-ink-2">
+            {c.data.card.bullets.map((b) => <li class="flex gap-3"><span class="mono w-20 shrink-0 tabular-nums">{b.n}</span>{b.text}</li>)}
+          </ul>
+          <p class="mt-auto pt-6"><a class="link" href={`/results/${c.id}/`}>Read the full case study</a></p>
+          </div>
+        </article>
+      ))}
     </div>
   </Section>
 

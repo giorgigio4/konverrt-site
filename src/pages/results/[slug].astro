@@ -1,0 +1,50 @@
+---
+// Markdown case studies from src/content/cases. The two hand-built pages (legacy: true) keep their own .astro files.
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Cta from '../../components/Cta.astro';
+import { site } from '../../data/site';
+import { webPage, breadcrumb } from '../../lib/schema';
+
+export async function getStaticPaths() {
+  const cases = await getCollection('cases', ({ data }) => !data.legacy && (import.meta.env.DEV || !data.draft));
+  return cases.map((c) => ({ params: { slug: c.id }, props: { c } }));
+}
+const { c } = Astro.props;
+const { Content } = await render(c);
+const d = c.data;
+const path = `/results/${c.id}/`;
+const crumbs = [{ name: 'Home', path: '/' }, { name: 'Results', path: '/results/' }, { name: d.h1!, path }];
+---
+<Base title={d.title!} description={d.description!} {path} noindex={d.draft} schema={[webPage(d.h1!, path, d.description!), breadcrumb(crumbs)]}>
+  <article class="case mx-auto max-w-6xl px-5 py-16 md:py-20">
+    <nav class="mono mb-8" aria-label="Breadcrumb"><a href="/" class="hover:text-ink">Home</a> / <a href="/results/" class="hover:text-ink">Results</a> / {d.crumb}</nav>
+    <header class="case-head">
+      <p class="mono">Case study · {d.label}</p>
+      <h1 class="mt-4">{d.h1}</h1>
+      <p class="mt-6 text-xl text-ink figure max-w-3xl">{d.subtitle}</p>
+      <p class="mt-5 text-lg text-ink-2 max-w-prose">{d.lede}</p>
+    </header>
+    {/* Top image sits right under the intro (Gio 2026-12-03: the search's own dashboard as proof, like the Gamma deck). */}
+    <figure class="mt-10 max-w-4xl">
+      <img src={d.cover} alt={d.coverAlt} width="1600" height={d.coverHeight} class="w-full h-auto rounded-md border border-line bg-white" />
+      {d.coverCaption && <figcaption class="mt-3 text-sm text-muted max-w-prose">{d.coverCaption}</figcaption>}
+    </figure>
+    {d.note && <p class="mt-6 text-sm text-muted max-w-prose">{d.note}</p>}
+    {d.stats.length > 0 && (
+      <dl class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-px bg-line border border-line rounded-md overflow-hidden max-w-4xl">
+        {d.stats.map((s) => (
+          <div class="bg-card p-5"><dt class="sr-only">{s.label}</dt><dd class="figure text-2xl tabular-nums">{s.value}</dd><dd class="mt-1 text-sm text-muted">{s.label}</dd></div>
+        ))}
+      </dl>
+    )}
+    <div class="case-body"><Content /></div>
+    {d.calendly && (
+      <a href={site.calendly} target="_blank" rel="noopener" class="mt-10 card p-5 flex items-center justify-between gap-4 max-w-prose hover:border-ink">
+        <span><span class="mono block">Calendly</span><span class="block mt-1 text-ink">30-Minute Discovery Call - Gio Bezhanishvili</span><span class="block mt-1 text-sm text-muted">{d.calendly}</span></span>
+        <span class="text-accent shrink-0" aria-hidden="true">→</span>
+      </a>
+    )}
+  </article>
+  <Cta />
+</Base>

@@ -10,7 +10,8 @@ Founded and run by Giorgi (Gio) Bezhanishvili. Registered in Tbilisi, Georgia (r
 
 - [Home](https://konverrt.com/): the offer in one page
 - [How it works](https://konverrt.com/how-it-works/): mandate, market sizing, outreach, qualification, handoff
-- [Results](https://konverrt.com/results/): 14 verbatim redacted owner replies and two sell-side case studies
+- [Results](https://konverrt.com/results/): 14 verbatim redacted owner replies and three case studies (two sell-side, one buy-side)
+- [Buy-side acquisition mandate case study](https://konverrt.com/results/buy-side-acquisition-mandate/): 916 owners contacted, 11.1% replied, 19 introduced and 17 accepted as qualified in under 8 weeks, for a first-time acquirer
 - [Pricing](https://konverrt.com/pricing/): batches of 10, $350 to $700 per lead, refund per miss, no success fee and why
 - [FAQ](https://konverrt.com/faq/): 21 questions advisors and PE firms ask, answered
 - [For sell-side M&A advisors](https://konverrt.com/for/ma-advisors/)

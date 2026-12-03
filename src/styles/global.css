@@ -229,8 +229,11 @@ input, textarea, select { font: inherit; }
 .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-md); box-shadow: var(--shadow-letter); background: var(--color-paper-2); }
 
 /* Case-study pages (/results/<case>/): readable text column, wider deck visuals */
-.case-sec { margin-top: 72px; max-width: 56rem; }
-.case-sec > h2 { max-width: 48rem; margin-bottom: 24px; }
+.case-sec { margin-top: 72px; max-width: 60rem; }
+.case-sec > h2 { max-width: 60rem; margin-bottom: 24px; text-wrap: pretty; }
+/* Case-study headings run wide (Gio 2026-12-03: 48rem + balance broke them into short stubs). pretty = fill the line, no orphan word. */
+.case-head { max-width: 60rem; }
+.case-head h1 { text-wrap: pretty; }
 .case-h3 { margin: 48px 0 16px; max-width: 65ch; font-size: 22px; line-height: 30px; }
 .case-text { max-width: 65ch; color: var(--color-ink-2); }
 .case-text > * + * { margin-top: 16px; }
@@ -241,6 +244,24 @@ input, textarea, select { font: inherit; }
 .case-text li + li { margin-top: 8px; }
 .case-text li::marker { color: var(--color-muted); }
 .case-callout { border-left: 3px solid var(--color-accent); background: var(--color-card); padding: 16px 20px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; color: var(--color-ink); }
+/* Markdown case studies (src/content/cases). Same look as the hand-built .case-sec/.case-text pages. */
+.case-body { max-width: 60rem; }
+.case-body > h2 { margin-top: 72px; margin-bottom: 24px; max-width: 60rem; text-wrap: pretty; }
+.case-body > h3 { margin: 48px 0 16px; max-width: 65ch; font-size: 22px; line-height: 30px; }
+.case-body > p, .case-body > ol, .case-body > ul, .case-body > blockquote { max-width: 65ch; color: var(--color-ink-2); }
+.case-body > * + p, .case-body > * + ol, .case-body > * + ul, .case-body > * + blockquote { margin-top: 16px; }
+.case-body strong { font-weight: 600; color: var(--color-ink); }
+.case-body em { font-style: normal; }
+.case-body ol { list-style: decimal; padding-left: 22px; } .case-body ul { list-style: disc; padding-left: 22px; }
+.case-body li + li { margin-top: 8px; } .case-body li::marker { color: var(--color-muted); }
+.case-body blockquote { border-left: 2px solid var(--color-accent); padding: 4px 0 4px 18px; color: var(--color-ink); }
+.case-body figure { margin: 40px 0; }
+.case-body figure img { width: 100%; height: auto; border: 1px solid var(--color-line); border-radius: 6px; background: #fff; }
+.case-body figcaption { margin-top: 12px; font-size: 14px; color: var(--color-muted); }
+.case-body table { width: 100%; max-width: 40rem; margin-top: 24px; border-collapse: collapse; font-size: 15px; line-height: 22px; }
+.case-body th, .case-body td { border-bottom: 1px solid var(--color-line); padding: 10px 8px; text-align: left; }
+.case-body td:last-child { text-align: right; font-variant-numeric: tabular-nums; color: var(--color-ink); }
+.case-body th { color: var(--color-ink); font-weight: 600; }
 
 /* Phones: the reply viewer goes full screen and shows the email at reading size (scrolls sideways) */
 @media (max-width: 767px) {
