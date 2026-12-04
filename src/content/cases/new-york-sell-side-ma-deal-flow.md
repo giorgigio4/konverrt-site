@@ -2,10 +2,10 @@
 legacy: true
 order: 2
 side: sell
-label: Sell-side · New York
+label: Sell-side
 card:
   title: 27 meetings, 5 LOIs, 3 closed, for a New York M&A advisory firm
-  blurb: A 47-person boutique advisory working $5M to $25M revenue companies, previously over 80% referral-sourced. What the client reported from the first engagement. The figures are the client's; we carry them as reported.
+  blurb: Sell-side search for a 47-person boutique advisory working $5M to $25M revenue companies, previously over 80% referral-sourced. What the client reported from the first engagement. The figures are the client's; we carry them as reported.
   thumb: /case/new-york-thumb.webp
   thumbHeight: 536
   bullets:

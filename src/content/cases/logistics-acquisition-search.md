@@ -1,12 +1,12 @@
 ---
 order: 3
 side: buy
-label: Buy-side · Logistics
+label: Buy-side · Add-on search
 pubDate: 2026-12-03
 title: Case study - buy-side acquisition search for a PE-backed platform
 description: 916 owners contacted, 19 introduced and 17 accepted as qualified in under 8 weeks, for an M&A firm running a buy-side search for a first-time acquirer.
 h1: How Konverrt Built an Acquisition Pipeline for a Buy-Side M&A Mandate
-crumb: Buy-side acquisition mandate
+crumb: Buy-side add-on search, logistics
 subtitle: 19 Owners Introduced in Under 8 Weeks. 17 Accepted as Qualified. 916 Prospects. One System.
 lede: How we found, emailed and screened founder-owned logistics operators for an M&A firm running an acquisition search for a PE-backed platform with no deals to its name yet.
 note: Client details are withheld under NDA. All performance figures are pulled directly from live campaign and billing systems.
@@ -22,7 +22,7 @@ coverCaption: A screenshot from the email sending software we used for this sear
 calendly: In 30 minutes I'll understand your mandate, your criteria, and whether reaching out to owners by email is the right fit for it. If it isn't, I'll say so.
 card:
   title: 19 owners introduced to a first-time acquirer, in under 8 weeks
-  blurb: A buy-side M&A firm searching for founder-owned logistics operators on behalf of a PE-backed platform with no completed deals to point to.
+  blurb: Buy-side add-on search - founder-owned logistics operators for a buyer with no completed acquisitions to point to.
   thumb: /case/buy-side-thumb.webp
   bullets:
     - { n: '916', text: 'owners contacted, every one verified as the real owner first' }

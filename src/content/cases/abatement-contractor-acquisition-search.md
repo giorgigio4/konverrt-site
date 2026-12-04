@@ -1,13 +1,13 @@
 ---
 order: 5
 side: buy
-label: Private equity · Environmental services
+label: Buy-side · Add-on search
 pubDate: 2026-12-04
 draft: false
 title: Case study - acquisition search for a PE-backed abatement company
 description: 874 owners of abatement and remediation contractors emailed, 23 introduced in under 9 weeks and 17 accepted, for a PE-backed company buying competitors.
 h1: How Konverrt Found 23 Abatement Contractors for a PE-Backed Buyer in Under 9 Weeks
-crumb: PE acquisition search, environmental services
+crumb: Buy-side add-on search, environmental services
 subtitle: 23 Owners Introduced in Under 9 Weeks. 17 Accepted as Qualified. 874 Owners Emailed.
 lede: A private-equity-backed abatement and remediation company wanted to buy founder-owned contractors like itself. A small trade, about half of it with no website, and a buyer whose name could not appear in one region. Here is how we found the owners, what went wrong, and what we changed.
 note: Client details are withheld. All figures are pulled directly from live campaign and billing systems, as of 4 December 2026. The search has ended.
@@ -22,8 +22,8 @@ coverAlt: Dashboard of the email sending software for this search, 15 July to 30
 coverCaption: The email sending software's figures for this search's campaigns. It shows 0 opens because we don't track whether emails are opened. "Bounced" means emails that didn't arrive - 28 of them, which is 3.2% counted against the 874 owners, or 1.2% of all emails sent. "Interested" is the software's own label (29 of 53 replies); after checking each one, we introduced 23.
 calendly: In 30 minutes I'll understand what you want to buy, your criteria, and whether reaching out to owners by email is the right fit for it. If it isn't, I'll say so.
 card:
-  title: 23 owners introduced to a PE-backed abatement company, in under 9 weeks
-  blurb: A private-equity-backed abatement and remediation company looking to buy founder-owned contractors, in a trade where half the companies have no website.
+  title: 23 owners introduced to an abatement company buying competitors, in under 9 weeks
+  blurb: Buy-side add-on search - founder-owned abatement and remediation contractors for a company growing by acquisition, in a trade where half the companies have no website.
   thumb: /case/environmental-thumb.webp
   bullets:
     - { n: '874', text: 'owners emailed in a small, licensed trade' }

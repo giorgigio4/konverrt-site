@@ -1,7 +1,7 @@
 ---
 order: 4
 side: sell
-label: Sell-side · Trades · Washington
+label: Sell-side
 pubDate: 2026-12-03
 title: Case study - 20 owners introduced to a Washington business broker
 description: A seller-side business broker in Kitsap, Pierce and Thurston counties got 20 trade and service business owners introduced in 24 days, with zero disputed.
@@ -22,7 +22,7 @@ coverCaption: A screenshot from the email sending software we used for this sear
 calendly: In 30 minutes I'll understand your market, the owners you want to meet, and whether reaching out to owners by email is the right fit for you. If it isn't, I'll say so.
 card:
   title: 20 owners introduced to a local business broker, in 24 days
-  blurb: A seller-side brokerage in Kitsap, Pierce and Thurston counties, Washington, looking for long-time owners of trade and service businesses.
+  blurb: Sell-side search for a business brokerage in Kitsap, Pierce and Thurston counties, Washington - long-time owners of trade and service businesses.
   thumb: /case/wa-broker-thumb.webp
   bullets:
     - { n: '1,242', text: 'owners emailed in a three-county market' }
