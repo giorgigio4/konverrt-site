@@ -90,15 +90,15 @@ Some of what owners wrote back:
 
 > "I suspect we might be a little large for your group."
 
-<p class="quote-by">Medical device company</p>
+<p class="quote-by">Medical device company · <a href="/proof/case/platform-01.png" data-view="/proof/case/platform-01.png" data-alt="Redacted reply from the owner - Platform search, medical device company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "We are not in sell mode but I am accumulating "optionality" for the time when we are."
 
-<p class="quote-by">Food manufacturer</p>
+<p class="quote-by">Food manufacturer · <a href="/proof/case/platform-02.png" data-view="/proof/case/platform-02.png" data-alt="Redacted reply from the owner - Platform search, food manufacturer" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "The timing of your note is interesting as we are currently evaluating a number of strategic opportunities"
 
-<p class="quote-by">Consumer health company</p>
+<p class="quote-by">Consumer health company · <a href="/proof/case/platform-03.png" data-view="/proof/case/platform-03.png" data-alt="Redacted reply from the owner - Platform search, consumer health company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 ## The Trade-Off: Slower, But the Right Companies
 

@@ -94,15 +94,15 @@ Some of what owners wrote back:
 
 > "Always up for hearing what people have going on and seeing what options are out there."
 
-<p class="quote-by">Industrial supply distributor</p>
+<p class="quote-by">Industrial supply distributor · <a href="/proof/case/addon-01.png" data-view="/proof/case/addon-01.png" data-alt="Redacted reply from the owner - Add-on search, industrial supply distributor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "Timing is not great right now. Could we schedule a call early November?"
 
-<p class="quote-by">Industrial distributor</p>
+<p class="quote-by">Industrial distributor · <a href="/proof/case/addon-02.png" data-view="/proof/case/addon-02.png" data-alt="Redacted reply from the owner - Add-on search, industrial distributor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "I am very interested."
 
-<p class="quote-by">Industrial supplier</p>
+<p class="quote-by">Industrial supplier · <a href="/proof/case/addon-03.png" data-view="/proof/case/addon-03.png" data-alt="Redacted reply from the owner - Add-on search, industrial supplier" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 ## What Went Wrong
 

@@ -68,7 +68,7 @@ The first email's point: the platform had no company in the owner's state yet, s
 
 > "What is their means of business? Do they purchase the company and operate it under their umbrella or do they operate it as a franchise?"
 
-<p class="quote-by">Founder, environmental contractor</p>
+<p class="quote-by">Founder, environmental contractor · <a href="/proof/case/abatement-01.png" data-view="/proof/case/abatement-01.png" data-alt="Redacted reply from the owner - Add-on search, environmental contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 So we wrote a version that answered it up front: bought outright, not a franchise, and the people who run the business stay. Side by side, the "first in your state" version produced 4 introductions to the second version's 1. Too few to call a winner. Each series was three short emails, the last one a brief note that took the owner off the list.
 
@@ -107,25 +107,25 @@ Some of what owners wrote back:
 
 > "I have maintained this business for 24 years and getting ready to retire."
 
-<p class="quote-by">Owner, abatement contractor</p>
+<p class="quote-by">Owner, abatement contractor · <a href="/proof/case/abatement-02.png" data-view="/proof/case/abatement-02.png" data-alt="Redacted reply from the owner - Add-on search, abatement contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "we would be interested in talking about selling"
 
-<p class="quote-by">Co-owner, environmental contractor</p>
+<p class="quote-by">Co-owner, environmental contractor · <a href="/proof/case/abatement-03.png" data-view="/proof/case/abatement-03.png" data-alt="Redacted reply from the owner - Add-on search, environmental contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "The time is getting close to being right, I need to move some things around and get the right people in place and that’s what I’m working on now."
 
-<p class="quote-by">Owner, abatement contractor</p>
+<p class="quote-by">Owner, abatement contractor · <a href="/proof/case/abatement-04.png" data-view="/proof/case/abatement-04.png" data-alt="Redacted reply from the owner - Add-on search, abatement contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "Check with us in 10 to 15 years."
 
-<p class="quote-by">Owner, abatement contractor</p>
+<p class="quote-by">Owner, abatement contractor · <a href="/proof/case/abatement-05.png" data-view="/proof/case/abatement-05.png" data-alt="Redacted reply from the owner - Add-on search, abatement contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 One objection told us something about the whole market:
 
 > "few founders remain running older asbestos remediation companies, so if that's important, we aren't a fit."
 
-<p class="quote-by">President, remediation company</p>
+<p class="quote-by">President, remediation company · <a href="/proof/case/abatement-06.png" data-view="/proof/case/abatement-06.png" data-alt="Redacted reply from the owner - Add-on search, remediation company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 Many of the older companies have already been bought, so the founder-owned ones that are left are worth finding early.
 

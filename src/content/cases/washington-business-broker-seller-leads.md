@@ -94,23 +94,23 @@ Some of what owners wrote back:
 
 > "I am definitely going to sell in the next year."
 
-<p class="quote-by">Owner, cabinetry and design business, WA</p>
+<p class="quote-by">Owner, cabinetry and design business, WA · <a href="/proof/case/washington-01.png" data-view="/proof/case/washington-01.png" data-alt="Redacted reply from the owner - Sell-side search, cabinetry and design business" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "My intention has always been to build it to sell it."
 
-<p class="quote-by">Owner, vehicle service shop, WA</p>
+<p class="quote-by">Owner, vehicle service shop, WA · <a href="/proof/case/washington-02.png" data-view="/proof/case/washington-02.png" data-alt="Redacted reply from the owner - Sell-side search, vehicle service shop" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "I'm ready to sell. When can we meet?"
 
-<p class="quote-by">Owner, family entertainment business, WA</p>
+<p class="quote-by">Owner, family entertainment business, WA · <a href="/proof/case/washington-03.png" data-view="/proof/case/washington-03.png" data-alt="Redacted reply from the owner - Sell-side search, family entertainment business" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "We are not looking to sell but if you are offering a free evaluation, I will take a look."
 
-<p class="quote-by">Owner, window and door installer, WA</p>
+<p class="quote-by">Owner, window and door installer, WA · <a href="/proof/case/washington-04.png" data-view="/proof/case/washington-04.png" data-alt="Redacted reply from the owner - Sell-side search, window and door installer" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "I am most likely 10 years away for selling but thought it was time to at least know what our company is worth."
 
-<p class="quote-by">Owner, plumbing and heating company, WA</p>
+<p class="quote-by">Owner, plumbing and heating company, WA · <a href="/proof/case/washington-05.png" data-view="/proof/case/washington-05.png" data-alt="Redacted reply from the owner - Sell-side search, plumbing and heating company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 Of 42 replies from real people, with auto-replies removed:
 
