@@ -40,4 +40,4 @@ export const nav = [
   { href: '/faq/', label: 'FAQ' },
 ];
 
-export const cta = { href: '/apply/', label: 'Apply for a pilot batch' };
+export const cta = { href: '/apply/', label: 'See 2 owners in your buy box' };
