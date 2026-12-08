@@ -7,7 +7,7 @@ import Cta from '../../components/Cta.astro';
 import { replies } from '../../data/replies';
 import { webPage, breadcrumb, service } from '../../lib/schema';
 const title = 'Deal origination for sell-side M&A advisors';
-const description = 'Owners of $2M to $50M companies who replied that they are open to a conversation about selling. Batches of 10, per-lead refund, no retainer.';
+const description = 'Owners of $2M to $50M companies who replied that they are open to a conversation about selling. Batches of 10, paid once, no retainer.';
 const strip = [4, 5, 1].map((n) => replies.find((r) => r.n === n)!);
 ---
 <Base {title} {description} path="/for/ma-advisors/" schema={[webPage(title, '/for/ma-advisors/', description), service(), breadcrumb([{ name: 'Home', path: '/' }, { name: 'For M&A advisors', path: '/for/ma-advisors/' }])]}>
@@ -19,7 +19,7 @@ const strip = [4, 5, 1].map((n) => replies.find((r) => r.n === n)!);
     <div class="mt-12 grid gap-10 md:grid-cols-2">
       <div class="max-w-prose">
         <h2>Why advisors buy batches</h2>
-        <p class="mt-3 text-ink-2">Referrals are lumpy. A good quarter is followed by a quiet one, and the quiet one is when the pipeline should have been built. A batch of ten is a known quantity: prepaid, defined in writing, refunded where it falls short, and repeatable whenever the pipeline needs it. No retainer sits on the books in a quiet month.</p>
+        <p class="mt-3 text-ink-2">Referrals are lumpy. A good quarter is followed by a quiet one, and the quiet one is when the pipeline should have been built. A batch of ten is a known quantity: prepaid, defined in writing, made good where it falls short, and repeatable whenever the pipeline needs it. No retainer sits on the books in a quiet month.</p>
       </div>
       <div class="max-w-prose">
         <h2>The line owners answer</h2>

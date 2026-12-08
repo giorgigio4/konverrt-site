@@ -22,7 +22,7 @@ export const service = () => ({
   '@type': 'Service',
   name: 'Deal origination for M&A advisors and private equity firms',
   serviceType: 'Deal origination',
-  description: 'Business owners who replied that they are open to a conversation about selling, delivered in batches of 10 within 30 days. Per-lead refund, no retainer, month to month.',
+  description: 'Business owners who replied that they are open to a conversation about selling, delivered in batches of 10 within 30 days. Paid once, no retainer, no contract.',
   provider: { '@id': `${site.url}/#org` },
   areaServed: 'US',
   audience: { '@type': 'BusinessAudience', audienceType: 'M&A advisors, lower-middle-market private equity firms, independent sponsors, search funds' },

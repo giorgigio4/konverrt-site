@@ -20,7 +20,7 @@ import { faqs } from '../data/faq';
 import { service, faqPage, webPage } from '../lib/schema';
 
 const title = 'Konverrt - Deal origination for M&A advisors and PE firms';
-const description = 'Business owners who want to talk about a transition, delivered in batches of 10 within 30 days. Per-lead refund, no retainer, month to month. M&A and PE owner outreach, done for you.';
+const description = 'Business owners who want to talk about a transition, delivered in batches of 10 within 30 days. Paid once, no retainer. M&A and PE owner outreach, done for you.';
 const hero = replies.find((r) => r.n === 8)!;
 const strip = [2, 3, 7].map((n) => replies.find((r) => r.n === n)!);
 const lead = replies.find((r) => r.n === 4)!;
@@ -31,8 +31,8 @@ const homeFaqs = faqs.filter((f) => f.home);
     <div class="hero-photo absolute inset-0 -z-10 bg-cover bg-center opacity-35" style="background-image:url('/hero-lisbon.jpg'); mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,0));" aria-hidden="true"></div>
     <div class="mx-auto max-w-6xl px-5 pt-14 pb-10 md:pt-20 md:pb-16 grid gap-12 md:grid-cols-[1fr_1.05fr] md:items-center">
     <div>
-      <h1 class="h-hero">10 introductions with engaged off-market owners in 30 days. <Mark>Refunded if we miss.</Mark></h1>
-      <p class="mt-6 text-lg text-ink-2 max-w-prose">For M&A advisors and PE firms. Batches of 10, no retainer, month to month.</p>
+      <h1 class="h-hero">10 introductions with engaged off-market owners in 30 days. <Mark>Paid once, no retainer.</Mark></h1>
+      <p class="mt-6 text-lg text-ink-2 max-w-prose">For M&A advisors and PE firms. If we are short at day 30, we keep going at no extra cost until you have ten.</p>
       <div class="mt-8 flex flex-wrap items-center gap-5">
         <a href={cta.href} class="btn btn-primary">{cta.label}</a>
         <a href="/results/" class="link text-sm">See the replies</a>
@@ -105,8 +105,8 @@ const homeFaqs = faqs.filter((f) => f.home);
     </div>
   </Section>
 
-  <Section title="Batches of 10. Refund for each we miss. No retainer" tight>
-    <p class="max-w-prose text-ink-2">A batch is prepaid and delivered within 30 days of launch. If we deliver eight, you are refunded two or credited to the next batch. Stop whenever you like. Price depends on the search and the size of your market.</p>
+  <Section title="The Off-Market Introductions Batch. Paid once. No retainer" tight>
+    <p class="max-w-prose text-ink-2">Ten owner introductions, delivered within 30 days of launch. If we deliver eight by day 30, we keep sending at no extra cost until you have ten, and if we are still short at day 60 we refund the difference. Stop after any batch. Price is $300 to $1,000 per introduction, set by the size of the companies you want.</p>
     <p class="mt-4"><a href="/pricing/" class="link text-sm">See pricing</a></p>
   </Section>
 

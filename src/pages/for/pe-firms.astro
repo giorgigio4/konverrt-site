@@ -7,7 +7,7 @@ import Cta from '../../components/Cta.astro';
 import { replies } from '../../data/replies';
 import { webPage, breadcrumb, service } from '../../lib/schema';
 const title = 'Proprietary deal sourcing for lower-middle-market PE';
-const description = 'Owner-run companies that fit your thesis and said yes to a call. Platform and add-on searches. Batches of 10, per-lead refund, no retainer.';
+const description = 'Owner-run companies that fit your thesis and said yes to a call. Platform and add-on searches. Batches of 10, paid once, no retainer.';
 const strip = [11, 9, 14].map((n) => replies.find((r) => r.n === n)!);
 ---
 <Base {title} {description} path="/for/pe-firms/" schema={[webPage(title, '/for/pe-firms/', description), service(), breadcrumb([{ name: 'Home', path: '/' }, { name: 'For PE firms', path: '/for/pe-firms/' }])]}>

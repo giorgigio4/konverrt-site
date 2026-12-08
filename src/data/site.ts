@@ -13,8 +13,17 @@ export const site = {
   calendly: 'https://calendly.com/gio-bezhanishvili/30-minute-discovery-call',
   ga4: 'G-GV3ZP0K8YW',
   fbPixel: '1119933531933605',
-  price: { min: 350, max: 700, currency: 'USD', unit: 'lead' },
+  price: { min: 300, max: 1000, currency: 'USD', unit: 'introduction' },
   batch: 10,
+  offerName: 'Off-Market Introductions Batch',
+  // Price per introduction by the EBITDA of the companies in the buy box (Gio 2026-12-08).
+  tiers: [
+    { band: 'Under $500K', price: 300 },
+    { band: '$500K to $1M', price: 350 },
+    { band: '$1M to $2M', price: 500 },
+    { band: '$2M to $5M', price: 650 },
+    { band: '$5M and up', price: 1000 },
+  ],
 };
 
 export const stats = [

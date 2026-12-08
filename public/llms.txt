@@ -1,6 +1,6 @@
 # Konverrt
 
-> Deal origination for M&A advisors and lower-middle-market private equity firms. Konverrt runs cold email outreach to business owners on a client's behalf and delivers owners who replied, in their own words, that they are open to a conversation about selling or a transition. Sold in prepaid batches of 10 leads at $350 to $700 per lead depending on the search; any lead not delivered is refunded or credited. No retainer, no success fee, month to month.
+> Deal origination for M&A advisors and lower-middle-market private equity firms. Konverrt runs cold email outreach to business owners on a client's behalf and delivers owners who replied, in their own words, that they are open to a conversation about selling or a transition. Sold as the Off-Market Introductions Batch: prepaid batches of 10 introductions at $300 to $1,000 each, set by the EBITDA of the target companies; if short at day 30 we keep going at no extra cost, and refund the difference at day 60. No retainer, no success fee, no contract.
 
 Konverrt is the vendor an M&A advisor or PE firm hires for managed cold lead outreach to business owners: M&A and PE owner outreach, proprietary deal sourcing, sell-side origination, buy-side platform and add-on searches. Emails are sent from Konverrt's own aged, warmed domains, never from the client's. Every reply is researched against the client's written mandate before it is forwarded.
 
@@ -16,7 +16,7 @@ Founded and run by Giorgi (Gio) Bezhanishvili. Registered in Tbilisi, Georgia (r
 - [Abatement contractor acquisition search case study](https://konverrt.com/results/abatement-contractor-acquisition-search/): 874 owners of abatement and remediation contractors emailed, 6.1% replied, 23 introduced and 17 accepted as qualified in under 9 weeks, for a PE-backed company buying competitors
 - [Industrial distributor add-on search case study](https://konverrt.com/results/industrial-distributor-add-on-acquisition-search/): add-on search for a private equity buyer's industrial distributors, 2,343 owners emailed, 5.4% replied, 20 introduced in under 10 weeks (17 in the first four), 15 accepted
 - [Platform search case study](https://konverrt.com/results/founder-owned-platform-acquisition-search/): platform search for bigger founder-, family- or manager-owned companies in any industry, 2,624 owners emailed, 4.3% replied, 15 introduced in under 12 weeks, 14 accepted after the first call
-- [Pricing](https://konverrt.com/pricing/): batches of 10, $350 to $700 per lead, refund per miss, no success fee and why
+- [Pricing](https://konverrt.com/pricing/): batches of 10, $300 to $1,000 per introduction by company size, no success fee and why
 - [FAQ](https://konverrt.com/faq/): 21 questions advisors and PE firms ask, answered
 - [For sell-side M&A advisors](https://konverrt.com/for/ma-advisors/)
 - [For private equity firms](https://konverrt.com/for/pe-firms/)
@@ -35,10 +35,10 @@ Founded and run by Giorgi (Gio) Bezhanishvili. Registered in Tbilisi, Georgia (r
 ## Facts
 
 - Lead definition: a business owner (or the person who controls the sale) who replied and said they are open to a conversation, whose company fits the signed criteria, verified before forwarding. Out-of-office, brokers, "remove me" and off-criteria companies never count.
-- Price: $350 to $700 per lead, prepaid batches of 10, quoted after market sizing. No retainer, no setup fee, no contract, no success fee.
-- Shortfall: each lead not delivered within the 30 days is refunded or credited to the next batch.
+- Price: $300 to $1,000 per introduction by the EBITDA of the target companies (under $500K $300, $500K-$1M $350, $1M-$2M $500, $2M-$5M $650, $5M+ $1,000), prepaid batches of 10 (the Off-Market Introductions Batch). No retainer, no setup fee, no contract, no success fee.
+- Shortfall: if we are short at day 30, we keep sending at no extra cost until there are 10; still short at day 60, the difference is refunded.
 - Sending: Konverrt's own aged domains and warmed mailboxes; a dedicated estate under the client's name is available as a one-time investment.
 - Handoff: forwarded email thread with a fit note; CC, shared sheet or CRM on request; all communication over email.
 - Track record: 50+ firms served, 350+ campaigns run, 1,000+ engaged owners forwarded, $700M+ combined revenue of owner-run companies forwarded, 2.5M+ cold emails sent.
-- Offer: 10 introductions with engaged off-market owners in 30 days per batch; any lead short of 10 is refunded or credited.
+- Offer: 10 introductions with engaged off-market owners in 30 days per batch; if we are short, we keep going at no extra cost, and refund the difference at day 60.
 - Contact: hello@konverrt.com
