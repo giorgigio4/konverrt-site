@@ -35,7 +35,7 @@ Founded and run by Giorgi (Gio) Bezhanishvili. Registered in Tbilisi, Georgia (r
 ## Facts
 
 - Lead definition: a business owner (or the person who controls the sale) who replied and said they are open to a conversation, whose company fits the signed criteria, verified before forwarding. Out-of-office, brokers, "remove me" and off-criteria companies never count.
-- Price: $300 to $1,000 per introduction by the EBITDA of the target companies (under $500K $300, $500K-$1M $350, $1M-$2M $500, $2M-$5M $650, $5M+ $1,000), prepaid batches of 10 (the Off-Market Introductions Batch). No retainer, no setup fee, no contract, no success fee.
+- Price: $300 to $1,000 per introduction by the EBITDA of the target companies (under $500K $300, $500K-$1M $350, $1M-$2M $500, $2M-$3M $650, $3M-$5M $800, $5M+ $1,000), prepaid batches of 10 (the Off-Market Introductions Batch). No retainer, no setup fee, no contract, no success fee.
 - Shortfall: if we are short at day 30, we keep sending at no extra cost until there are 10; still short at day 60, the difference is refunded.
 - Sending: Konverrt's own aged domains and warmed mailboxes; a dedicated estate under the client's name is available as a one-time investment.
 - Handoff: forwarded email thread with a fit note; CC, shared sheet or CRM on request; all communication over email.

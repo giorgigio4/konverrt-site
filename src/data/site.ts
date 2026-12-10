@@ -21,7 +21,8 @@ export const site = {
     { band: 'Under $500K', price: 300 },
     { band: '$500K to $1M', price: 350 },
     { band: '$1M to $2M', price: 500 },
-    { band: '$2M to $5M', price: 650 },
+    { band: '$2M to $3M', price: 650 },
+    { band: '$3M to $5M', price: 800 },
     { band: '$5M and up', price: 1000 },
   ],
 };
