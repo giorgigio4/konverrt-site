@@ -62,7 +62,7 @@ This is a different job from most of our other searches. There, the email usuall
 ## What Made It Hard
 
 1. **Volume without loosening the list.** A team of callers wants a steady flow, and the easy way to send more is to stop being picky. Every owner still had to clear the size floor and run the company themselves.
-2. **Most owners aren't selling.** The offer had to be worth a yes from someone with no plans to sell this year - which is exactly why it was a valuation and not a call.
+2. **Owners don't answer a sales pitch from a stranger.** The offer had to be worth a yes on its own - which is why it was a valuation and not a call.
 3. **Never sound like a broker.** That was the client's own rule. No listings, no buyers lined up, no pressure.
 
 ## Building the List
@@ -101,33 +101,27 @@ One introduction was credited: the list data had filed the owner of a different 
 
 ## What Came Back
 
-Most owners who said yes weren't planning to sell. That's the point of the model.
+The owners who said yes run real companies. Of the 16 whose size shows up in business databases, 12 have 20 or more employees.
 
-> "Send it, I’ll look at it. Not really interested in selling but I may."
+> "I would be interested in seeing this tool."
 
-<p class="quote-by">Owner, industrial machining company, TX · <a href="/proof/case/valuation-offer-01.png" data-view="/proof/case/valuation-offer-01.png" data-alt="Redacted reply from the owner - Sell-side search, industrial machining company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">President · HVAC and electrical contractor · LA · $5M-$20M revenue · <a href="/proof/case/valuation-offer-01.png" data-view="/proof/case/valuation-offer-01.png" data-alt="Redacted reply from the owner - Sell-side search, HVAC and electrical contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-> "yeah i wouldnt be ready for this for about anothwr 5 yeqrs but go ahead send it over"
+> "Sure, I would be interested in seeing your analysis"
 
-<p class="quote-by">Owner, plumbing company, FL · <a href="/proof/case/valuation-offer-02.png" data-view="/proof/case/valuation-offer-02.png" data-alt="Redacted reply from the owner - Sell-side search, plumbing company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Owner · landscaping company · OH · about $11M revenue · <a href="/proof/case/valuation-offer-02.png" data-view="/proof/case/valuation-offer-02.png" data-alt="Redacted reply from the owner - Sell-side search, landscaping company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-> "Im not selling but yo never know."
+> "That sounds good to me"
 
-<p class="quote-by">Owner, pest control company, FL · <a href="/proof/case/valuation-offer-03.png" data-view="/proof/case/valuation-offer-03.png" data-alt="Redacted reply from the owner - Sell-side search, pest control company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
-
-> "3 written offers in the past 9 months. I'd love to see if you actually know what drives the multiplies in my industry"
-
-<p class="quote-by">Owner, pest control company, SC · <a href="/proof/case/valuation-offer-04.png" data-view="/proof/case/valuation-offer-04.png" data-alt="Redacted reply from the owner - Sell-side search, pest control company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
-
-> "How did you find out what I was thinking about and starting to plan an exit plan might be of interest in the future?"
-
-<p class="quote-by">Owner, shoreline restoration company, FL · <a href="/proof/case/valuation-offer-05.png" data-view="/proof/case/valuation-offer-05.png" data-alt="Redacted reply from the owner - Sell-side search, shoreline restoration company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">President and owner · pest control company · NH · $3M-$9M revenue · <a href="/proof/case/valuation-offer-03.png" data-view="/proof/case/valuation-offer-03.png" data-alt="Redacted reply from the owner - Sell-side search, pest control company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 Some went straight to the phone, which is where the advisor's callers took over:
 
 > "Please call me Tuesday around 11am"
 
-<p class="quote-by">CEO, trucking company, TX · <a href="/proof/case/valuation-offer-06.png" data-view="/proof/case/valuation-offer-06.png" data-alt="Redacted reply from the owner - Sell-side search, trucking company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">CEO · trucking company · TX · 20-99 employees · <a href="/proof/case/valuation-offer-04.png" data-view="/proof/case/valuation-offer-04.png" data-alt="Redacted reply from the owner - Sell-side search, trucking company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+
+<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply.</p>
 
 Trade and home-service businesses made up 18 of the 25 - 8 of them pest control companies - with the rest from manufacturing and construction, logistics, professional services and aesthetics, across 8 states.
 
