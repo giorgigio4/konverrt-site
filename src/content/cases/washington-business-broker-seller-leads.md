@@ -19,6 +19,8 @@ cover: /case/wa-broker/bison-dashboard.webp
 coverHeight: 995
 coverAlt: Our email sending software's dashboard for this search - 1,813 emails sent, 1,242 people contacted, 0 opens, 52 replies (4.19%), 41 bounced (3.3%), 0 unsubscribed, 20 tagged interested (38.46%) - with a chart of daily sends from early November.
 coverCaption: A screenshot from the email sending software we used for this search. It shows 0 opens because we don't track whether emails are opened. "Bounced" means emails that didn't arrive - 41 of them, which is 3.3% counted against the 1,242 owners, or 2.3% of all emails sent. "Interested" is 20 of the 52 owners who replied.
+youtubeId: yBFeSbp0rJQ
+youtubeTitle: Client interview from a catch-up call
 calendly: In 30 minutes I'll understand your market, the owners you want to meet, and whether reaching out to owners by email is the right fit for you. If it isn't, I'll say so.
 card:
   title: 20 owners introduced to a local business broker, in 24 days

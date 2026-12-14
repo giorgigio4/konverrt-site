@@ -52,6 +52,9 @@ const cases = defineCollection({
     coverCaption: z.string().optional(),                 // shown under the top image (e.g. how to read a dashboard)
     calendly: z.string().optional(),                     // blurb for the closing Calendly card
     pubDate: z.coerce.date().optional(),
+    youtubeId: z.string().optional(),                    // client interview, same facade as the Midwest page
+    youtubeTitle: z.string().optional(),
+    youtubePoster: z.string().startsWith('/case/').optional(),
   }).superRefine((d, ctx) => {
     if (d.legacy) return;
     for (const k of PAGE_FIELDS) if (!d[k]) ctx.addIssue({ code: 'custom', path: [k], message: `${k} is required unless legacy: true` });

@@ -3,6 +3,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Cta from '../../components/Cta.astro';
+import YouTubeFacade from '../../components/YouTubeFacade.astro';
 import { site } from '../../data/site';
 import { webPage, breadcrumb } from '../../lib/schema';
 
@@ -37,6 +38,12 @@ const crumbs = [{ name: 'Home', path: '/' }, { name: 'Results', path: '/results/
           <div class="bg-card p-5"><dt class="sr-only">{s.label}</dt><dd class="figure text-2xl tabular-nums">{s.value}</dd><dd class="mt-1 text-sm text-muted">{s.label}</dd></div>
         ))}
       </dl>
+    )}
+    {d.youtubeId && (
+      <section class="mt-14 max-w-4xl">
+        <p class="text-ink-2 mb-4">{d.youtubeTitle || 'Client interview'}</p>
+        <YouTubeFacade id={d.youtubeId} title={d.youtubeTitle || 'Client interview'} poster={d.youtubePoster} />
+      </section>
     )}
     <div class="case-body"><Content /></div>
     {d.calendly && (
