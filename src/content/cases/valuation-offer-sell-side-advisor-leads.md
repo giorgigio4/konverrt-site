@@ -18,7 +18,7 @@ stats:
 cover: /case/valuation-offer/dashboard.webp
 coverHeight: 987
 coverAlt: The email sending software's figures for this search, rebuilt in its dashboard layout - 8,885 emails sent, 5,879 people contacted, 0 opens, 152 replies (2.59%), 84 bounced (1.43%), 0 unsubscribed, 27 tagged interested (17.76%) - with a chart of daily sends from mid October to mid December.
-coverCaption: The email sending software's figures for this search, rebuilt in its dashboard layout from the figures for this search. It shows 0 opens because we don't track whether emails are opened. 373 owners were emailed in two rounds and are counted once. "Bounced" means emails that didn't arrive - 84 of them, which is 1.43% counted against the 5,879 owners, or 0.9% of all emails sent. "Interested" is the software's own tag on 27 of the 152 replies, not the number of owners introduced.
+coverCaption: The email sending software's figures for this search, rebuilt in its dashboard layout from the figures for this search. It shows 0 opens because we don't track whether emails are opened. 373 owners were emailed in two rounds and are counted once. "Bounced" means emails that didn't arrive - 84 of them, which is 1.43% counted against the 5,879 owners, or 0.9% of all emails sent. "Interested" is the software's own tag on 27 of the 152 replies, not the number of owners introduced. The empty weekday in late November is Thanksgiving.
 calendly: In 30 minutes I'll understand your market, the owners you want to meet, and whether reaching out to owners by email is the right fit for you. If it isn't, I'll say so.
 card:
   title: 25 owners into a sell-side advisor's pipeline, in 7 weeks
