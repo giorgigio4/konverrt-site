@@ -80,7 +80,6 @@ What worked:
 
 - **Plain subject lines.** The best one was the owner's first name, in lowercase.
 - **The second email beat the first.** It named the consolidation wave and made one point: this buyer wants owners who stay and keep running their business, not former owners who end up as employees.
-- **Room to say "not yet".** Every email series made it fine to be years away, so owners who weren't selling still wrote back.
 - **The last email.** Roughly a quarter of all replies from real people came from the final email - a short note that takes the owner off the list and leaves the door open. One owner answered it by asking for a meeting.
 
 <figure><img src="/case/buy-side/breakup-email.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A three-email series - email 1, email 2, and a highlighted final email - with an arrow from the final email to a reply bubble, labelled roughly 25 percent of all replies from real people." /></figure>

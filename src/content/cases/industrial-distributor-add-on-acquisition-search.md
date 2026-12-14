@@ -94,15 +94,13 @@ Some of what owners wrote back:
 
 > "Always up for hearing what people have going on and seeing what options are out there."
 
-<p class="quote-by">Industrial supply distributor · <a href="/proof/case/addon-01.png" data-view="/proof/case/addon-01.png" data-alt="Redacted reply from the owner - Add-on search, industrial supply distributor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
-
-> "Timing is not great right now. Could we schedule a call early November?"
-
-<p class="quote-by">Industrial distributor · <a href="/proof/case/addon-02.png" data-view="/proof/case/addon-02.png" data-alt="Redacted reply from the owner - Add-on search, industrial distributor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Owner · industrial supply distributor · about 20-30 employees · <a href="/proof/case/addon-01.png" data-view="/proof/case/addon-01.png" data-alt="Redacted reply from the owner - Add-on search, industrial supply distributor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "I am very interested."
 
-<p class="quote-by">Industrial supplier · <a href="/proof/case/addon-03.png" data-view="/proof/case/addon-03.png" data-alt="Redacted reply from the owner - Add-on search, industrial supplier" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Owner · coatings distributor · 5-19 employees · <a href="/proof/case/addon-03.png" data-view="/proof/case/addon-03.png" data-alt="Redacted reply from the owner - Add-on search, industrial supplier" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+
+<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply. Where no reliable figure exists, no size is shown.</p>
 
 ## What Went Wrong
 

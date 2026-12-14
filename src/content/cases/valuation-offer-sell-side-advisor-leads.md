@@ -115,13 +115,17 @@ The owners who said yes run real companies. Of the 16 whose size shows up in bus
 
 <p class="quote-by">President and owner · pest control company · NH · $3M-$9M revenue · <a href="/proof/case/valuation-offer-03.png" data-view="/proof/case/valuation-offer-03.png" data-alt="Redacted reply from the owner - Sell-side search, pest control company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
+> "3 written offers in the past 9 months. I'd love to see if you actually know what drives the multiplies in my industry"
+
+<p class="quote-by">Owner · pest control company · SC · <a href="/proof/case/valuation-offer-04.png" data-view="/proof/case/valuation-offer-04.png" data-alt="Redacted reply from the owner - Sell-side search, pest control company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+
 Some went straight to the phone, which is where the advisor's callers took over:
 
 > "Please call me Tuesday around 11am"
 
-<p class="quote-by">CEO · trucking company · TX · 20-99 employees · <a href="/proof/case/valuation-offer-04.png" data-view="/proof/case/valuation-offer-04.png" data-alt="Redacted reply from the owner - Sell-side search, trucking company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">CEO · trucking company · TX · 20-99 employees · <a href="/proof/case/valuation-offer-05.png" data-view="/proof/case/valuation-offer-05.png" data-alt="Redacted reply from the owner - Sell-side search, trucking company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply.</p>
+<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply. Where no reliable figure exists, no size is shown.</p>
 
 Trade and home-service businesses made up 18 of the 25 - 8 of them pest control companies - with the rest from manufacturing and construction, logistics, professional services and aesthetics, across 8 states.
 
