@@ -100,13 +100,13 @@ Some of what owners wrote back:
 
 > "My intention has always been to build it to sell it."
 
-<p class="quote-by">Owner · vehicle service shop · WA · <a href="/proof/case/washington-02.png" data-view="/proof/case/washington-02.png" data-alt="Redacted reply from the owner - Sell-side search, vehicle service shop" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Owner · vehicle service shop · WA · under 10 employees · <a href="/proof/case/washington-02.png" data-view="/proof/case/washington-02.png" data-alt="Redacted reply from the owner - Sell-side search, vehicle service shop" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "I'm ready to sell. When can we meet?"
 
-<p class="quote-by">Owner · family entertainment business · WA · <a href="/proof/case/washington-03.png" data-view="/proof/case/washington-03.png" data-alt="Redacted reply from the owner - Sell-side search, family entertainment business" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Owner · family entertainment business · WA · 1-20 employees, under $1M revenue · <a href="/proof/case/washington-03.png" data-view="/proof/case/washington-03.png" data-alt="Redacted reply from the owner - Sell-side search, family entertainment business" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply. Where no reliable figure exists, no size is shown.</p>
+<p class="text-sm text-muted size-note">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply, so some are approximate.</p>
 
 Of 42 replies from real people, with auto-replies removed:
 

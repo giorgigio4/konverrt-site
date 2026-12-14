@@ -13,6 +13,7 @@ const rules = [
   [/bg-clip-text|text-transparent|radial-gradient|(?<!mask-image:\s)(?<!-webkit-mask-image:\s)(?<!repeating-)linear-gradient/, 'gradient'],
   [/\u2014/, 'em dash'],
   [/font-style:\s*italic|\bitalic\b/, 'italic'],
+  // Exception (Gio 2026-12-14): .size-note under case-study quotes uses `font-style: italic` (in global.css, not in page HTML) so the size caveat stands out.
   [/rounded-full/, 'rounded-full'],
 ];
 let bad = 0;

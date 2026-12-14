@@ -100,7 +100,7 @@ Some of what owners wrote back:
 
 <p class="quote-by">Chairman · media production and broadcasting company · $20M+ revenue, 51-200 employees · <a href="/proof/case/platform-04.png" data-view="/proof/case/platform-04.png" data-alt="Redacted reply from the owner - Platform search, media production and broadcasting company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply. Where no reliable figure exists, no size is shown.</p>
+<p class="text-sm text-muted size-note">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply, so some are approximate.</p>
 
 ## The Trade-Off: Slower, But the Right Companies
 

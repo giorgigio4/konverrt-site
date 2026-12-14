@@ -111,11 +111,11 @@ Some of what owners wrote back:
 
 > "we would be interested in talking about selling"
 
-<p class="quote-by">Co-owner · environmental contractor · <a href="/proof/case/abatement-03.png" data-view="/proof/case/abatement-03.png" data-alt="Redacted reply from the owner - Add-on search, environmental contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Co-owner · environmental contractor · about 1-10 employees · <a href="/proof/case/abatement-03.png" data-view="/proof/case/abatement-03.png" data-alt="Redacted reply from the owner - Add-on search, environmental contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 > "The time is getting close to being right, I need to move some things around and get the right people in place and that’s what I’m working on now."
 
-<p class="quote-by">Owner · abatement contractor · <a href="/proof/case/abatement-04.png" data-view="/proof/case/abatement-04.png" data-alt="Redacted reply from the owner - Add-on search, abatement contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
+<p class="quote-by">Owner · abatement contractor · about 10-13 employees · <a href="/proof/case/abatement-04.png" data-view="/proof/case/abatement-04.png" data-alt="Redacted reply from the owner - Add-on search, abatement contractor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
 One objection told us something about the whole market:
 
@@ -123,7 +123,7 @@ One objection told us something about the whole market:
 
 <p class="quote-by">President · remediation company · 2-10 employees · <a href="/proof/case/abatement-06.png" data-view="/proof/case/abatement-06.png" data-alt="Redacted reply from the owner - Add-on search, remediation company" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply. Where no reliable figure exists, no size is shown.</p>
+<p class="text-sm text-muted size-note">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply, so some are approximate.</p>
 
 Many of the older companies have already been bought, so the founder-owned ones that are left are worth finding early.
 

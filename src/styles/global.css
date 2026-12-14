@@ -354,3 +354,11 @@ html:not([data-mode="light"]) .mode-btn .i-sun { display: block; } html:not([dat
 /* Owner-quote attribution under a markdown blockquote: tied to the quote, not a loose paragraph. */
 .case-body > .quote-by { margin-top: 6px; padding-left: 20px; font-size: 14px; line-height: 20px; color: var(--color-muted); }
 .case-body > .quote-by + blockquote { margin-top: 36px; }
+
+/* Client photo in testimonials: small circle (border-radius, the rounded utility class is gated). */
+.avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid var(--color-line); }
+/* "View the email" links must read as links (Gio 2026-12-14): accent colour + underline everywhere. */
+a[data-view] { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a[data-view]:hover { color: var(--color-accent-ink); }
+/* Size-estimate note under case-study quotes: slanted so it does not blend in (Gio 2026-12-14 exception to the no-italics rule). */
+.size-note { font-style: italic; }

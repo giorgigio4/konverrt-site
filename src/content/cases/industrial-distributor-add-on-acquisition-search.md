@@ -104,7 +104,7 @@ Some of what owners wrote back:
 
 <p class="quote-by">Founder · welding supply distributor · $10M-$25M revenue · <a href="/proof/case/addon-04.png" data-view="/proof/case/addon-04.png" data-alt="Redacted reply from the owner - Add-on search, welding supply distributor" class="mono whitespace-nowrap hover:text-accent">View the email</a></p>
 
-<p class="text-sm text-muted">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply. Where no reliable figure exists, no size is shown.</p>
+<p class="text-sm text-muted size-note">Company sizes are estimates from public business databases and the company's own profiles at the time of the reply, so some are approximate.</p>
 
 ## What Went Wrong
 
