@@ -1,8 +1,10 @@
-export type Compare = { slug: string; name: string; checked: string; summary: string; description: string; intro: string; rows: [string, string, string][]; pickThem: string; pickUs: string };
+export type Compare = { slug: string; name: string; checked: string; summary: string; description: string; intro: string; rows: [string, string, string][]; pickThem: string; pickUs: string; site?: string; also?: { lead: string; name: string; url: string; text: string } };
 
 export const compares: Compare[] = [
   {
     slug: 'konverrt-vs-dealsource-systems', name: 'DealSource Systems', checked: '5 November 2026',
+    site: 'https://dealsourcesystems.com/',
+    also: { lead: 'DealSource Systems is part of', name: 'Danish Lead Co', url: 'https://danishleadco.io/', text: ', which describes itself as "a fully managed B2B outbound agency, founded in 2021" in Aarhus, Denmark. If you want outbound beyond deal origination, they serve "private equity and M&A firms, manufacturers and suppliers, B2B SaaS and technology companies" and more.' },
     summary: 'Per-lead batches with refund vs a flat $4,000 a month retainer. Same market, different risk.',
     description: 'Per-lead batches with refund vs a $4,000 a month flat retainer. Same market, different risk.',
     intro: 'Both run cold outreach to business owners for M&A advisors and PE firms, buy side and sell side. The difference is what you pay for: DealSource sells months of a running system; we sell owner conversations, ten at a time, and keep going until we deliver them.',

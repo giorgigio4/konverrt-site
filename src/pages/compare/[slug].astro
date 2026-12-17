@@ -28,7 +28,8 @@ const path = `/compare/${c.slug}/`;
       <div class="max-w-prose"><h2>When to pick {c.name}</h2><p class="mt-3 text-ink-2">{c.pickThem}</p></div>
       <div class="max-w-prose"><h2>When to pick Konverrt</h2><p class="mt-3 text-ink-2">{c.pickUs}</p></div>
     </div>
-    <p class="mt-10 mono note">Quotes are from {c.name}'s own pages as read on {c.checked}. If something has changed, write to hello@konverrt.com and we will correct it.</p>
+    {c.also && <p class="mt-10 max-w-prose text-ink-2">{c.also.lead} <a class="link" href={c.also.url} target="_blank" rel="noopener">{c.also.name}</a>{c.also.text}</p>}
+    <p class="mt-10 mono note">Quotes are from {c.site ? <a class="link" href={c.site} target="_blank" rel="noopener">{c.name}</a> : c.name}'s own pages as read on {c.checked}. If something has changed, write to hello@konverrt.com and we will correct it.</p>
   </Section>
   <Cta />
 </Base>
