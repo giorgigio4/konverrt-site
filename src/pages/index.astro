@@ -4,7 +4,6 @@ import Section from '../components/Section.astro';
 import ForwardCard from '../components/ForwardCard.astro';
 import ReplyQuote from '../components/ReplyQuote.astro';
 import FaqList from '../components/FaqList.astro';
-import Vsl from '../components/Vsl.astro';
 import SystemDiagram from '../components/SystemDiagram.astro';
 import Cta from '../components/Cta.astro';
 import Mark from '../components/Mark.astro';
@@ -40,7 +39,15 @@ const homeFaqs = faqs.filter((f) => f.home);
       <p class="trust mt-6"><span class="figure tabular-nums">350+</span> campaigns run</p>
     </div>
     <div class="md:mt-2">
-      <Vsl id="6a53843e56f44a4693cc54b7dd84d637" title="How the deal sourcing system works, walked through by Gio" minutes={7} poster="/vsl-poster.jpg" />
+      <div class="relative mt-10 md:mt-0">
+        <Stamp top="Replied" bottom={`step 2 · ${hero.date.slice(5)}/${hero.date.slice(2, 4)}`} />
+        <ForwardCard
+          note="Owner-operator, privately held manufacturer, Wisconsin. Replied to step 2. Open to a call next week - calendar link sent."
+          quote={hero.quote}
+          who={hero.who}
+          img={hero.img}
+        />
+      </div>
     </div>
     </div>
   </section>
@@ -58,21 +65,12 @@ const homeFaqs = faqs.filter((f) => f.home);
   </section>
 
   <Section title="What lands in your inbox" intro="Each lead is a business owner who replied and said, in their own words, that they are open to talking. We check the company against your criteria, add one line on why it fits, and forward the thread.">
-    <div class="grid gap-12 md:grid-cols-[1fr_1.1fr] md:items-center">
-      <ul class="space-y-6">
+    <div>
+      <ul class="grid gap-8 md:grid-cols-3">
         <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconCheck} /><div><h3>Ten conversations, not ten names</h3><p class="mt-1 text-ink-2">A reply that says yes to a call. Out-of-offices, brokers and "remove me" never count.</p></div></li>
         <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconEye} /><div><h3>You approve every email</h3><p class="mt-1 text-ink-2">Short and plain, in the owner's language. Nothing sends without your yes.</p></div></li>
         <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconShield} /><div><h3>Warm infrastructure, not your domain</h3><p class="mt-1 text-ink-2">Our own aged domains and warmed mailboxes, so emails go out within days. A dedicated set under your name is a one-time setup.</p></div></li>
       </ul>
-      <div class="relative mt-14 md:mt-0">
-        <Stamp top="Replied" bottom={`step 2 · ${hero.date.slice(5)}/${hero.date.slice(2, 4)}`} />
-        <ForwardCard
-          note="Owner-operator, privately held manufacturer, Wisconsin. Replied to step 2. Open to a call next week - calendar link sent."
-          quote={hero.quote}
-          who={hero.who}
-          img={hero.img}
-        />
-      </div>
     </div>
   </Section>
 
