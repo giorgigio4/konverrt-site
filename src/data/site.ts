@@ -14,7 +14,9 @@ export const site = {
   ga4: 'G-GV3ZP0K8YW',
   fbPixel: '1119933531933605',
   price: { min: 300, max: 1000, currency: 'USD', unit: 'introduction' },
-  batch: 10,
+  // Gio 2026-12-22: everyone starts with 5; after that, batches of 10 at the same price per introduction.
+  firstBatch: 5,
+  nextBatch: 10,
   offerName: 'Off-Market Introductions Batch',
   // Price per introduction by the EBITDA of the companies in the buy box (Gio 2026-12-08).
   tiers: [

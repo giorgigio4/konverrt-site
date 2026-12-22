@@ -6,29 +6,29 @@ import Mark from '../components/Mark.astro';
 import { site } from '../data/site';
 import { service, webPage, breadcrumb } from '../lib/schema';
 const title = 'Pricing - the Off-Market Introductions Batch';
-const description = 'Ten owner introductions in 30 days, $300 to $1,000 each by the size of the companies you want. Paid once. No retainer, no contract.';
-const rows = Array.from({ length: 10 }, (_, i) => i + 1);
+const description = 'Start with five owner introductions in 30 days, $300 to $1,000 each by the size of the companies you want. Paid once. No retainer, no contract.';
+const rows = Array.from({ length: site.firstBatch }, (_, i) => i + 1);
 ---
 <Base {title} {description} path="/pricing/" schema={[webPage(title, '/pricing/', description), service(), breadcrumb([{ name: 'Home', path: '/' }, { name: 'Pricing', path: '/pricing/' }])]}>
   <Section>
     <div class="max-w-3xl">
-      <h1>${site.price.min} to ${site.price.max.toLocaleString('en-US')} per introduction, <Mark>ten at a time</Mark></h1>
-      <p class="mt-6 text-lg text-ink-2">The {site.offerName}: ten owners who replied in writing that they are open to a conversation. We launch within 7 days of your email approval and deliver within 30 days of launch. You pay once. No retainer, no setup fee, no contract.</p>
+      <h1>${site.price.min} to ${site.price.max.toLocaleString('en-US')} per introduction, <Mark>starting with five</Mark></h1>
+      <p class="mt-6 text-lg text-ink-2">The {site.offerName}: your first batch is five owners who replied in writing that they are open to a conversation. We launch within 7 days of your email approval and deliver within 30 days of launch. You pay once. No retainers or setup fees. Size and fit guaranteed: if an owner is outside what you approved, we replace the introduction.</p>
     </div>
     <div class="price-tiles mt-10">
       <div class="price-tile"><div class="mono">Per introduction</div><div class="figure mt-2 tabular-nums">${site.price.min}-${site.price.max.toLocaleString('en-US')}</div><p class="mt-2 text-sm text-ink-2">Set by the size of the companies you want. See the table below.</p></div>
-      <div class="price-tile"><div class="mono">Per batch</div><div class="figure mt-2 tabular-nums">10 owners</div><p class="mt-2 text-sm text-ink-2">Each one replied in writing that they are open to a conversation.</p></div>
-      <div class="price-tile"><div class="mono">If we miss</div><div class="figure mt-2">We keep going</div><p class="mt-2 text-sm text-ink-2">At no extra cost until you have ten. Still short at day 60, the difference is refunded.</p></div>
+      <div class="price-tile"><div class="mono">First batch</div><div class="figure mt-2 tabular-nums">5 owners</div><p class="mt-2 text-sm text-ink-2">Enough to judge the quality. Want more after that? Ten at a time, same price each.</p></div>
+      <div class="price-tile"><div class="mono">If we miss</div><div class="figure mt-2">We keep going</div><p class="mt-2 text-sm text-ink-2">At no extra cost until you have five. Still short at day 60, the difference is refunded.</p></div>
     </div>
   </Section>
 
   <Section title="Price by company size" tight>
     <div class="overflow-x-auto max-w-xl">
       <table class="w-full text-sm border-t border-line">
-        <thead><tr class="text-left text-muted"><th class="py-3 pr-4 font-medium">EBITDA of the companies you want</th><th class="py-3 pr-4 font-medium text-right">Per introduction</th><th class="py-3 font-medium text-right">Batch of 10</th></tr></thead>
+        <thead><tr class="text-left text-muted"><th class="py-3 pr-4 font-medium">EBITDA of the companies you want</th><th class="py-3 pr-4 font-medium text-right">Per introduction</th><th class="py-3 pr-4 font-medium text-right">First 5</th><th class="py-3 font-medium text-right">Next 10</th></tr></thead>
         <tbody class="divide-y divide-line border-y border-line">
           {site.tiers.map((t) => (
-            <tr><td class="py-3 pr-4">{t.band}</td><td class="py-3 pr-4 text-right tabular-nums">${t.price.toLocaleString('en-US')}</td><td class="py-3 text-right tabular-nums">${(t.price * site.batch).toLocaleString('en-US')}</td></tr>
+            <tr><td class="py-3 pr-4">{t.band}</td><td class="py-3 pr-4 text-right tabular-nums">${t.price.toLocaleString('en-US')}</td><td class="py-3 pr-4 text-right tabular-nums">${(t.price * site.firstBatch).toLocaleString('en-US')}</td><td class="py-3 text-right tabular-nums">${(t.price * site.nextBatch).toLocaleString('en-US')}</td></tr>
           ))}
         </tbody>
       </table>
@@ -40,22 +40,22 @@ const rows = Array.from({ length: 10 }, (_, i) => i + 1);
     <div class="grid gap-12 md:grid-cols-[1fr_1.05fr] md:items-start">
       <ol class="space-y-6">
         <li class="flex gap-4"><span class="mono w-8 shrink-0 pt-1">01</span><div><h3>We size your market</h3><p class="mt-1 text-ink-2">We count the owner-run companies that fit and tell you which price band most of them sit in.</p></div></li>
-        <li class="flex gap-4"><span class="mono w-8 shrink-0 pt-1">02</span><div><h3>You prepay ten</h3><p class="mt-1 text-ink-2">Ten times the quoted price. Nothing else is added later.</p></div></li>
+        <li class="flex gap-4"><span class="mono w-8 shrink-0 pt-1">02</span><div><h3>You prepay five</h3><p class="mt-1 text-ink-2">Five times the quoted price. Nothing else is added later.</p></div></li>
         <li class="flex gap-4"><span class="mono w-8 shrink-0 pt-1">03</span><div><h3>We deliver, you count</h3><p class="mt-1 text-ink-2">Each owner reply is forwarded with a fit note. You see the running count.</p></div></li>
-        <li class="flex gap-4"><span class="mono w-8 shrink-0 pt-1">04</span><div><h3>Short at day 30, we keep going</h3><p class="mt-1 text-ink-2">Eight delivered by day 30 means we keep sending, at no extra cost, until you have ten. Still short at day 60, we refund the difference. Then you decide on the next ten.</p></div></li>
+        <li class="flex gap-4"><span class="mono w-8 shrink-0 pt-1">04</span><div><h3>Short at day 30, we keep going</h3><p class="mt-1 text-ink-2">Four delivered by day 30 means we keep sending, at no extra cost, until you have five. Still short at day 60, we refund the difference. Then you decide on the next ten.</p></div></li>
       </ol>
       <div class="card shadow-letter overflow-hidden" aria-label="Batch ledger, example"><div class="airmail" aria-hidden="true"></div><div class="p-5 md:p-6">
-        <div class="flex items-center justify-between mono mb-3"><span>Batch ledger · example</span><span>10 prepaid</span></div>
+        <div class="flex items-center justify-between mono mb-3"><span>Batch ledger · example</span><span>5 prepaid</span></div>
         <ol class="border-t border-line">
           {rows.map((n) => (
             <li class="grid grid-cols-[32px_1fr_auto] items-center gap-3 py-2.5 border-b border-line text-sm">
               <span class="mono tabular-nums">{String(n).padStart(2, '0')}</span>
-              {n <= 8 ? <span class="text-ink-2">Owner reply forwarded</span> : <span class="text-muted line-through">Not delivered</span>}
-              {n <= 8 ? <span class="text-ok text-xs">counted</span> : <span class="text-accent text-xs">sending, no extra cost</span>}
+              {n <= 4 ? <span class="text-ink-2">Owner reply forwarded</span> : <span class="text-muted line-through">Not delivered</span>}
+              {n <= 4 ? <span class="text-ok text-xs">counted</span> : <span class="text-accent text-xs">sending, no extra cost</span>}
             </li>
           ))}
         </ol>
-        <p class="mt-4 text-sm text-muted">Eight delivered by day 30. We keep sending for the last two at no extra cost.</p>
+        <p class="mt-4 text-sm text-muted">Four delivered by day 30. We keep sending for the last one at no extra cost.</p>
       </div></div>
     </div>
   </Section>
@@ -82,7 +82,7 @@ const rows = Array.from({ length: 10 }, (_, i) => i + 1);
       <table class="w-full text-sm border-t border-line">
         <thead><tr class="text-left text-muted"><th class="py-3 pr-4 font-medium"></th><th class="py-3 pr-4 font-medium">Konverrt</th><th class="py-3 font-medium">Typical retainer vendor</th></tr></thead>
         <tbody class="divide-y divide-line border-y border-line">
-          <tr><td class="py-3 pr-4 text-muted">You pay for</td><td class="py-3 pr-4">Owner conversations, ten at a time</td><td class="py-3">A month of activity</td></tr>
+          <tr><td class="py-3 pr-4 text-muted">You pay for</td><td class="py-3 pr-4">Owner conversations, starting with five</td><td class="py-3">A month of activity</td></tr>
           <tr><td class="py-3 pr-4 text-muted">If nothing comes</td><td class="py-3 pr-4">We keep going at no extra cost, refund at day 60</td><td class="py-3">The month is spent</td></tr>
           <tr><td class="py-3 pr-4 text-muted">Minimum term</td><td class="py-3 pr-4">One batch</td><td class="py-3">90 days or more</td></tr>
           <tr><td class="py-3 pr-4 text-muted">Price published</td><td class="py-3 pr-4">Yes, by range</td><td class="py-3">Sometimes</td></tr>

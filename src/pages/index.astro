@@ -19,7 +19,7 @@ import { faqs } from '../data/faq';
 import { service, faqPage, webPage } from '../lib/schema';
 
 const title = 'Konverrt - Deal origination for M&A advisors and PE firms';
-const description = 'Business owners who want to talk about a transition, delivered in batches of 10 within 30 days. Paid once, no retainer. M&A and PE owner outreach, done for you.';
+const description = 'Business owners who want to talk about a transition, starting with 5 introductions in 30 days. No retainers or setup fees. M&A and PE owner outreach, done for you.';
 const hero = replies.find((r) => r.n === 8)!;
 const strip = [2, 3, 7].map((n) => replies.find((r) => r.n === n)!);
 const lead = replies.find((r) => r.n === 4)!;
@@ -30,8 +30,9 @@ const homeFaqs = faqs.filter((f) => f.home);
     <div class="hero-photo absolute inset-0 -z-10 bg-cover bg-center opacity-35" style="background-image:url('/hero-lisbon.jpg'); mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,0)); -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,.9), rgba(0,0,0,0));" aria-hidden="true"></div>
     <div class="mx-auto max-w-6xl px-5 pt-14 pb-10 md:pt-20 md:pb-16 grid gap-12 md:grid-cols-[1fr_1.05fr] md:items-center">
     <div>
-      <h1 class="h-hero">10 introductions to <Mark>off-market owners open to selling</Mark>, in 30 days.</h1>
-      <p class="mt-6 text-lg text-ink-2 max-w-prose">For M&A advisors and PE firms. Every owner told us in writing they want to talk, and their company fits the buy box you approve. Paid once, no retainer. Short at day 30, we keep going at no extra cost.</p>
+      <h1 class="h-hero">A batch of 5 <Mark>off-market owner introductions</Mark>, delivered straight into your inbox within 30 days.</h1>
+      <p class="mt-6 text-lg text-ink-2 max-w-prose">No retainers or setup fees. Size and fit guaranteed.</p>
+      <p class="mt-3 text-sm text-muted max-w-prose">For M&A advisors and PE firms. If an owner is outside the size or criteria you approved, we replace the introduction.</p>
       <div class="mt-8 flex flex-wrap items-center gap-5">
         <a href={cta.href} class="btn btn-primary">{cta.label}</a>
         <a href="/results/" class="link text-sm">See the replies</a>
@@ -67,7 +68,7 @@ const homeFaqs = faqs.filter((f) => f.home);
   <Section title="What lands in your inbox" intro="Each lead is a business owner who replied and said, in their own words, that they are open to talking. We check the company against your criteria, add one line on why it fits, and forward the thread.">
     <div>
       <ul class="grid gap-8 md:grid-cols-3">
-        <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconCheck} /><div><h3>Ten conversations, not ten names</h3><p class="mt-1 text-ink-2">A reply that says yes to a call. Out-of-offices, brokers and "remove me" never count.</p></div></li>
+        <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconCheck} /><div><h3>Five conversations, not five names</h3><p class="mt-1 text-ink-2">A reply that says yes to a call. Out-of-offices, brokers and "remove me" never count.</p></div></li>
         <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconEye} /><div><h3>You approve every email</h3><p class="mt-1 text-ink-2">Short and plain, in the owner's language. Nothing sends without your yes.</p></div></li>
         <li class="flex gap-4"><span class="sys-ico shrink-0" aria-hidden="true" set:html={iconShield} /><div><h3>Warm infrastructure, not your domain</h3><p class="mt-1 text-ink-2">Our own aged domains and warmed mailboxes, so emails go out within days. A dedicated set under your name is a one-time setup.</p></div></li>
       </ul>
@@ -103,8 +104,8 @@ const homeFaqs = faqs.filter((f) => f.home);
     </div>
   </Section>
 
-  <Section title="The Off-Market Introductions Batch. Paid once. No retainer" tight>
-    <p class="max-w-prose text-ink-2">Ten owner introductions, delivered within 30 days of launch. If we deliver eight by day 30, we keep sending at no extra cost until you have ten, and if we are still short at day 60 we refund the difference. Stop after any batch. Price is $300 to $1,000 per introduction, set by the size of the companies you want.</p>
+  <Section title="5 introductions. No retainers or setup fees. Size and fit guaranteed" tight>
+    <p class="max-w-prose text-ink-2">Your first batch is five owner introductions, delivered within 30 days of launch. You pay once. If an owner is outside the size or criteria you approved, we replace the introduction. If we deliver four by day 30, we keep sending at no extra cost until you have five, and if we are still short at day 60 we refund the difference. Then you decide: stop there, or take the next ten at the same price per introduction. Price is $300 to $1,000 per introduction, set by the size of the companies you want.</p>
     <p class="mt-4"><a href="/pricing/" class="link text-sm">See pricing</a></p>
   </Section>
 
