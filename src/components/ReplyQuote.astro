@@ -1,8 +1,8 @@
 ---
 import ReplyGlyph from './ReplyGlyph.astro';
 import ViewLink from './ViewLink.astro';
-interface Props { quote: string; who: string; img?: string; size?: 'base' | 'lg' }
-const { quote, who, img, size = 'base' } = Astro.props;
+interface Props { quote: string; who: string; img?: string; size?: 'base' | 'lg'; linkTabindex?: number }
+const { quote, who, img, size = 'base', linkTabindex } = Astro.props;
 ---
 <figure class="card p-5 md:p-6 flex flex-col gap-4 h-full">
   <div class="flex gap-3">
@@ -11,6 +11,6 @@ const { quote, who, img, size = 'base' } = Astro.props;
   </div>
   <figcaption class="mt-auto flex items-end justify-between gap-4 text-sm text-muted">
     <span>{who}</span>
-    {img && <ViewLink img={img} alt={`Redacted reply: ${who}`} />}
+    {img && <ViewLink img={img} alt={`Redacted reply: ${who}`} tabindex={linkTabindex} />}
   </figcaption>
 </figure>
